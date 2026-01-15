@@ -1,0 +1,3312 @@
+amenities_deliverer_app/lib/app_themes.dart: (Same as supplier app)
+
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:amenities_deliverer_app/constants.dart';
+
+class AppThemes {
+  static final ThemeData lightTheme = ThemeData(
+    brightness: Brightness.light,
+    colorScheme: const ColorScheme.light(
+      primary: AppColors.bluePrimary,
+      secondary: AppColors.blueSecondary,
+      surface: AppColors.lightSurface,
+      error: AppColors.lightError,
+      onPrimary: AppColors.lightOnPrimary,
+      onSecondary: AppColors.lightOnPrimary,
+      onSurface: AppColors.lightOnPrimary,
+      onError: Colors.white,
+    ),
+    scaffoldBackgroundColor: AppColors.lightBackground,
+    dividerColor: AppColors.grey.withOpacity(0.3),
+    appBarTheme: AppBarTheme(
+      backgroundColor: AppColors.lightBackground,
+      scrolledUnderElevation: 0,
+      elevation: 0,
+      centerTitle: true,
+      titleTextStyle: GoogleFonts.poppins(
+        color: AppColors.lightOnPrimary,
+        fontSize: 20.0,
+        fontWeight: FontWeight.w600,
+      ),
+      iconTheme: const IconThemeData(color: AppColors.lightOnPrimary),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        foregroundColor: AppColors.lightOnPrimary,
+        backgroundColor: AppColors.bluePrimary,
+        shadowColor: AppColors.bluePrimary.withOpacity(0.3),
+        textStyle: GoogleFonts.cabin(
+          fontSize: 16.0,
+          fontWeight: FontWeight.w600,
+        ),
+        padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 24),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        elevation: 5,
+        surfaceTintColor: Colors.transparent,
+        minimumSize: const Size(120, 56),
+        disabledBackgroundColor: AppColors.grey.withOpacity(0.5),
+      ).copyWith(
+        overlayColor: MaterialStateProperty.all(AppColors.blueSecondary.withOpacity(0.1)),
+      ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: AppColors.bluePrimary,
+        textStyle: GoogleFonts.cabin(
+          fontSize: 16.0,
+          fontWeight: FontWeight.w600,
+        ),
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+      ),
+    ),
+    cardTheme: CardThemeData(
+      color: AppColors.lightSurface,
+      shadowColor: AppColors.bluePrimary.withOpacity(0.3),
+      elevation: 5,
+      margin: const EdgeInsets.all(12.0),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+    ),
+    listTileTheme: ListTileThemeData(
+      contentPadding: const EdgeInsets.symmetric(vertical: 8, horizontal: 16),
+      iconColor: AppColors.bluePrimary,
+      textColor: AppColors.lightOnPrimary,
+      tileColor: AppColors.lightSurface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+    ),
+    bottomNavigationBarTheme: BottomNavigationBarThemeData(
+      type: BottomNavigationBarType.fixed,
+      backgroundColor: AppColors.lightBackground,
+      selectedItemColor: AppColors.bluePrimary,
+      unselectedItemColor: AppColors.grey,
+      elevation: 2,
+      selectedLabelStyle: GoogleFonts.cabin(fontWeight: FontWeight.w600),
+      unselectedLabelStyle: GoogleFonts.cabin(fontWeight: FontWeight.w400),
+    ),
+    textTheme: TextTheme(
+      displayLarge: GoogleFonts.poppins(
+        color: AppColors.lightOnPrimary,
+        fontSize: 26.0,
+        fontWeight: FontWeight.w700,
+      ),
+      displayMedium: GoogleFonts.poppins(
+        color: AppColors.lightOnPrimary,
+        fontSize: 22.0,
+        fontWeight: FontWeight.w600,
+      ),
+      titleLarge: GoogleFonts.poppins(
+        color: AppColors.lightOnPrimary,
+        fontSize: 18.0,
+        fontWeight: FontWeight.w600,
+      ),
+      bodyLarge: GoogleFonts.cabin(
+        color: AppColors.lightOnPrimary,
+        fontSize: 16.0,
+        fontWeight: FontWeight.w400,
+      ),
+      bodyMedium: GoogleFonts.cabin(
+        color: AppColors.lightOnPrimary,
+        fontSize: 14.0,
+        fontWeight: FontWeight.w400,
+      ),
+      labelLarge: GoogleFonts.cabin(
+        color: AppColors.lightOnPrimary,
+        fontSize: 16.0,
+        fontWeight: FontWeight.w600,
+      ),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: AppColors.lightSurface.withOpacity(0.9),
+      hintStyle: GoogleFonts.cabin(color: AppColors.grey),
+      labelStyle: GoogleFonts.cabin(color: AppColors.lightOnPrimary),
+      errorStyle: GoogleFonts.cabin(color: AppColors.lightError),
+      contentPadding: const EdgeInsets.symmetric(vertical: 16, horizontal: 16),
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: BorderSide.none,
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: BorderSide.none,
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: AppColors.bluePrimary, width: 2.0),
+      ),
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: AppColors.lightError),
+      ),
+      focusedErrorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: AppColors.lightError, width: 2.0),
+      ),
+    ),
+    dialogTheme: DialogThemeData(
+      backgroundColor: AppColors.lightSurface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      titleTextStyle: GoogleFonts.poppins(
+        color: AppColors.lightOnPrimary,
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+      ),
+      contentTextStyle: GoogleFonts.cabin(
+        color: AppColors.lightOnPrimary,
+        fontSize: 16,
+      ),
+    ),
+  );
+
+  static final ThemeData darkTheme = ThemeData(
+    brightness: Brightness.dark,
+    colorScheme: const ColorScheme.dark(
+      primary: AppColors.bluePrimary,
+      secondary: AppColors.blueSecondary,
+      surface: AppColors.darkSurface,
+      error: AppColors.darkError,
+      onPrimary: AppColors.darkOnPrimary,
+      onSecondary: AppColors.darkOnPrimary,
+      onSurface: AppColors.darkOnPrimary,
+      onError: Colors.white,
+    ),
+    scaffoldBackgroundColor: AppColors.darkBackground,
+    dividerColor: AppColors.grey.withOpacity(0.3),
+    appBarTheme: AppBarTheme(
+      backgroundColor: AppColors.darkBackground,
+      scrolledUnderElevation: 0,
+      elevation: 0,
+      centerTitle: true,
+      titleTextStyle: GoogleFonts.poppins(
+        color: AppColors.darkOnPrimary,
+        fontSize: 20.0,
+        fontWeight: FontWeight.w600,
+      ),
+      iconTheme: const IconThemeData(color: AppColors.darkOnPrimary),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        foregroundColor: AppColors.darkOnPrimary,
+        backgroundColor: AppColors.bluePrimary,
+        shadowColor: AppColors.bluePrimary.withOpacity(0.4),
+        textStyle: GoogleFonts.cabin(
+          fontSize: 16.0,
+          fontWeight: FontWeight.w600,
+        ),
+        padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 24),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        elevation: 5,
+        surfaceTintColor: Colors.transparent,
+        minimumSize: const Size(120, 56),
+        disabledBackgroundColor: AppColors.grey.withOpacity(0.5),
+      ).copyWith(
+        overlayColor: MaterialStateProperty.all(AppColors.blueSecondary.withOpacity(0.1)),
+      ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: AppColors.bluePrimary,
+        textStyle: GoogleFonts.cabin(
+          fontSize: 16.0,
+          fontWeight: FontWeight.w600,
+        ),
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+      ),
+    ),
+    cardTheme: CardThemeData(
+      color: AppColors.darkSurface,
+      shadowColor: AppColors.bluePrimary.withOpacity(0.4),
+      elevation: 5,
+      margin: const EdgeInsets.all(12.0),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+    ),
+    listTileTheme: ListTileThemeData(
+      contentPadding: const EdgeInsets.symmetric(vertical: 8, horizontal: 16),
+      iconColor: AppColors.bluePrimary,
+      textColor: AppColors.darkOnPrimary,
+      tileColor: AppColors.darkSurface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+    ),
+    bottomNavigationBarTheme: BottomNavigationBarThemeData(
+      type: BottomNavigationBarType.fixed,
+      backgroundColor: AppColors.darkBackground,
+      selectedItemColor: AppColors.bluePrimary,
+      unselectedItemColor: AppColors.grey,
+      elevation: 2,
+      selectedLabelStyle: GoogleFonts.cabin(fontWeight: FontWeight.w600),
+      unselectedLabelStyle: GoogleFonts.cabin(fontWeight: FontWeight.w400),
+    ),
+    textTheme: TextTheme(
+      displayLarge: GoogleFonts.poppins(
+        color: AppColors.darkOnPrimary,
+        fontSize: 26.0,
+        fontWeight: FontWeight.w700,
+      ),
+      displayMedium: GoogleFonts.poppins(
+        color: AppColors.darkOnPrimary,
+        fontSize: 22.0,
+        fontWeight: FontWeight.w600,
+      ),
+      titleLarge: GoogleFonts.poppins(
+        color: AppColors.darkOnPrimary,
+        fontSize: 18.0,
+        fontWeight: FontWeight.w600,
+      ),
+      bodyLarge: GoogleFonts.cabin(
+        color: AppColors.darkOnPrimary,
+        fontSize: 16.0,
+        fontWeight: FontWeight.w400,
+      ),
+      bodyMedium: GoogleFonts.cabin(
+        color: AppColors.darkOnPrimary,
+        fontSize: 14.0,
+        fontWeight: FontWeight.w400,
+      ),
+      labelLarge: GoogleFonts.cabin(
+        color: AppColors.darkOnPrimary,
+        fontSize: 16.0,
+        fontWeight: FontWeight.w600,
+      ),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: AppColors.darkSurface.withOpacity(0.9),
+      hintStyle: GoogleFonts.cabin(color: AppColors.grey),
+      labelStyle: GoogleFonts.cabin(color: AppColors.darkOnPrimary),
+      errorStyle: GoogleFonts.cabin(color: AppColors.darkError),
+      contentPadding: const EdgeInsets.symmetric(vertical: 16, horizontal: 16),
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: BorderSide.none,
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: BorderSide.none,
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: AppColors.bluePrimary, width: 2.0),
+      ),
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: AppColors.darkError),
+      ),
+      focusedErrorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: AppColors.darkError, width: 2.0),
+      ),
+    ),
+    dialogTheme: DialogThemeData(
+      backgroundColor: AppColors.darkSurface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      titleTextStyle: GoogleFonts.poppins(
+        color: AppColors.darkOnPrimary,
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+      ),
+      contentTextStyle: GoogleFonts.cabin(
+        color: AppColors.darkOnPrimary,
+        fontSize: 16,
+      ),
+    ),
+  );
+}
+
+amenities_deliverer_app/lib/constants.dart: (Same as supplier app)
+
+import 'package:flutter/material.dart';
+
+class AppColors {
+  static const Color bluePrimary = Color(0xFF1E88E5);
+  static const Color blueSecondary = Color(0xFF64B5F6);
+  static const Color lightBackground = Color(0xFFF5F7FA);
+  static const Color darkBackground = Color(0xFF121212);
+  static const Color lightSurface = Color(0xFFFFFFFF);
+  static const Color darkSurface = Color(0xFF1E1E1E);
+  static const Color lightError = Color(0xFFE57373);
+  static const Color darkError = Color(0xFFEF5350);
+  static const Color grey = Color(0xFF78909C);
+  static const Color lightOnPrimary = Colors.black;
+  static const Color darkOnPrimary = Color(0xFFE0E0E0);
+  static const Color green = Color(0xFF4CAF50);
+}
+
+amenities_deliverer_app/lib/l10n/app_en.arb: (Simplified for deliverer app)
+
+{
+  "@@locale": "en",
+  "appTitle": "Amenities Deliverer App",
+  "email": "Email",
+  "emailRequired": "Email is required",
+  "invalidEmail": "Please enter a valid email",
+  "password": "Password",
+  "passwordRequired": "Password is required",
+  "forgotPassword": "Forgot Password?",
+  "login": "Login",
+  "otp": "OTP",
+  "otpInvalid": "Please enter a 6-digit OTP",
+  "verify": "Verify",
+  "resendOtp": "Resend OTP",
+  "success": "Success",
+  "error": "Error",
+  "cancel": "Cancel",
+  "save": "Save",
+  "confirmDeletion": "Confirm Deletion",
+  "confirmLogout": "Are you sure you want to log out?",
+  "confirmDeleteItem": "Are you sure you want to delete this item?",
+  "confirmDeletePromotion": "Are you sure you want to delete this promotion?",
+  "liters": "Liters",
+  "item": "Item",
+  "brand": "Brand",
+  "size": "Size",
+  "quantity": "Quantity",
+  "price": "Price",
+  "type": "Type",
+  "bags": "Bags",
+  "basePrice": "Base Price",
+  "additionalBags": "Additional Bags",
+  "additionalBagPrice": "Additional Bag Price",
+  "pricePerBag": "Price Per Bag",
+  "trips": "Trips",
+  "pricePerTrip": "Price Per Trip",
+  "deliveryFee": "Delivery Fee",
+  "totalCost": "Total Cost",
+  "submitRating": "Submit Rating"
+}
+
+amenities_deliverer_app/lib/l10n/app_sw.arb: (Simplified for deliverer app - Swahili)
+
+{
+  "@@locale": "sw",
+  "appTitle": "Programu ya Uwasilishaji ya Huduma",
+  "email": "Barua pepe",
+  "emailRequired": "Barua pepe inahitajika",
+  "invalidEmail": "Tafadhali ingiza barua pepe halali",
+  "password": "Nenosiri",
+  "passwordRequired": "Nenosiri linahitajika",
+  "forgotPassword": "Umesahau Nenosiri?",
+  "login": "Ingia",
+  "otp": "OTP",
+  "otpInvalid": "Tafadhali ingiza OTP ya nambari 6",
+  "verify": "Thibitisha",
+  "resendOtp": "Tuma OTP Upya",
+  "success": "Imefanikiwa",
+  "error": "Hitilafu",
+  "cancel": "Ghairi",
+  "save": "Hifadhi",
+  "confirmDeletion": "Thibitisha Kufuta",
+  "confirmLogout": "Una uhakika unataka kutoka?",
+  "confirmDeleteItem": "Una uhakika unataka kufuta bidhaa hii?",
+  "confirmDeletePromotion": "Una uhakika unataka kufuta ofa hii?",
+  "liters": "Lita",
+  "item": "Bidhaa",
+  "brand": "Chapa",
+  "size": "Ukubwa",
+  "quantity": "Kiasi",
+  "price": "Bei",
+  "type": "Aina",
+  "bags": "Mifuko",
+  "basePrice": "Bei ya Msingi",
+  "additionalBags": "Mifuko ya Ziada",
+  "additionalBagPrice": "Bei ya Mfuko wa Ziada",
+  "pricePerBag": "Bei kwa Mfuko",
+  "trips": "Safari",
+  "pricePerTrip": "Bei kwa Safari",
+  "deliveryFee": "Ada ya Uwasilishaji",
+  "totalCost": "Jumla ya Gharama",
+  "submitRating": "Tuma Ukadiriaji"
+}
+
+amenities_deliverer_app/lib/l10n/app_localizations.dart: (Generated automatically by Flutter, but ensure generate: true in pubspec.yaml)
+
+You'll need to run flutter pub get and then flutter gen-l10n in your new deliverer app project to generate this file based on the .arb files.
+
+amenities_deliverer_app/lib/main.dart:
+
+import 'package:amenities_deliverer_app/app_themes.dart';
+import 'package:amenities_deliverer_app/l10n/app_localizations.dart';
+import 'package:amenities_deliverer_app/providers/locale_provider.dart';
+import 'package:amenities_deliverer_app/providers/theme_provider.dart';
+import 'package:amenities_deliverer_app/screens/deliverer_home_screen.dart';
+import 'package:amenities_deliverer_app/screens/deliverer_login_screen.dart';
+import 'package:amenities_deliverer_app/screens/deliverer_order_details_screen.dart';
+import 'package:amenities_deliverer_app/screens/deliverer_profile_screen.dart';
+import 'package:amenities_deliverer_app/screens/splash_screen.dart';
+import 'package:amenities_deliverer_app/services/preferences_service.dart';
+import 'package:amenities_deliverer_app/utilities/navigation_service.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+void main() {
+  runApp(const ProviderScope(child: MyApp()));
+}
+
+class MyApp extends ConsumerStatefulWidget {
+  const MyApp({super.key});
+
+  @override
+  ConsumerState<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends ConsumerState<MyApp> {
+  @override
+  Widget build(BuildContext context) {
+    final locale = ref.watch(localeProvider);
+    final themeMode = ref.watch(themeProvider);
+    final preferencesService = ref.watch(preferencesServiceProvider);
+
+    return FutureBuilder<double>(
+      future: preferencesService.getFontSize(),
+      builder: (context, snapshot) {
+        final fontSize = snapshot.data ?? 16.0;
+        return MaterialApp(
+          title: 'Amenities Deliverer App',
+          theme: AppThemes.lightTheme.copyWith(
+            textTheme: AppThemes.lightTheme.textTheme.apply(
+              fontSizeFactor: fontSize / 16.0,
+            ),
+          ),
+          darkTheme: AppThemes.darkTheme.copyWith(
+            textTheme: AppThemes.darkTheme.textTheme.apply(
+              fontSizeFactor: fontSize / 16.0,
+            ),
+          ),
+          themeMode: themeMode,
+          locale: locale,
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          supportedLocales: const [
+            Locale('en'),
+            Locale('sw'),
+          ],
+          navigatorKey: NavigationService.navigatorKey,
+          initialRoute: NavigationService.splash,
+          routes: {
+            NavigationService.splash: (context) => const SplashScreen(),
+            NavigationService.delivererLogin: (context) => const DelivererLoginScreen(),
+            NavigationService.delivererHome: (context) => const DelivererHomeScreen(),
+            NavigationService.delivererOrderDetails: (context) => DelivererOrderDetailsScreen(
+                  orderId: (ModalRoute.of(context)!.settings.arguments as Map)['orderId'],
+                ),
+            NavigationService.delivererProfile: (context) => const DelivererProfileScreen(),
+          },
+        );
+      },
+    );
+  }
+}
+
+amenities_deliverer_app/lib/models/deliverer.dart: (Copied from supplier app - NEW file)
+
+import 'package:uuid/uuid.dart';
+import 'package:amenities_deliverer_app/models/supplier.dart'; // For Coordinates
+
+/// Represents a deliverer linked to a specific supplier.
+class Deliverer {
+  final String delivererId;
+  final String supplierId;
+  final String firstName;
+  final String lastName;
+  final String email;
+  final String password; // For mock purposes
+  final String phoneNumber;
+  final Coordinates? currentLocation; // Optional, for real-time tracking
+  final String status; // e.g., 'available', 'on_delivery', 'offline'
+  final DateTime createdAt;
+
+  Deliverer({
+    String? delivererId,
+    required this.supplierId,
+    required this.firstName,
+    required this.lastName,
+    required this.email,
+    required this.password,
+    required this.phoneNumber,
+    this.currentLocation,
+    this.status = 'available',
+    required this.createdAt,
+  }) : delivererId = delivererId ?? const Uuid().v4();
+
+  factory Deliverer.fromJson(Map<String, dynamic> json) {
+    return Deliverer(
+      delivererId: json['deliverer_id'],
+      supplierId: json['supplier_id'],
+      firstName: json['first_name'],
+      lastName: json['last_name'],
+      email: json['email'],
+      password: json['password'],
+      phoneNumber: json['phone_number'],
+      currentLocation: json['current_location'] != null
+          ? Coordinates.fromJson(json['current_location'] as Map<String, dynamic>)
+          : null,
+      status: json['status'],
+      createdAt: DateTime.parse(json['created_at']),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'deliverer_id': delivererId,
+      'supplier_id': supplierId,
+      'first_name': firstName,
+      'last_name': lastName,
+      'email': email,
+      'password': password,
+      'phone_number': phoneNumber,
+      'current_location': currentLocation?.toJson(),
+      'status': status,
+      'created_at': createdAt.toIso8601String(),
+    };
+  }
+
+  Deliverer copyWith({
+    String? delivererId,
+    String? supplierId,
+    String? firstName,
+    String? lastName,
+    String? email,
+    String? password,
+    String? phoneNumber,
+    Coordinates? currentLocation,
+    String? status,
+    DateTime? createdAt,
+  }) {
+    return Deliverer(
+      delivererId: delivererId ?? this.delivererId,
+      supplierId: supplierId ?? this.supplierId,
+      firstName: firstName ?? this.firstName,
+      lastName: lastName ?? this.lastName,
+      email: email ?? this.email,
+      password: password ?? this.password,
+      phoneNumber: phoneNumber ?? this.phoneNumber,
+      currentLocation: currentLocation ?? this.currentLocation,
+      status: status ?? this.status,
+      createdAt: createdAt ?? this.createdAt,
+    );
+  }
+}
+
+amenities_deliverer_app/lib/models/order.dart: (Simplified from supplier app, relevant parts only for deliverer)
+
+import 'package:uuid/uuid.dart';
+import 'package:amenities_deliverer_app/models/supplier.dart'; // Import for Coordinates
+
+class Order {
+  final String orderId;
+  final String userId;
+  final String supplierId;
+  final String? supplierLocationId;
+  final String category;
+  final OrderDetails details;
+  final DeliveryAddress deliveryAddress;
+  final Schedule schedule;
+  final String instructions;
+  String status;
+  final DateTime createdAt;
+  final DateTime? estimatedDeliveryTime;
+  final String? paymentMethod;
+  final bool isRecurring;
+  String? assignedDelivererId; // Crucial for deliverer app
+
+  Order({
+    String? orderId,
+    required this.userId,
+    required this.supplierId,
+    this.supplierLocationId,
+    required this.category,
+    required this.details,
+    required this.deliveryAddress,
+    required this.schedule,
+    required this.instructions,
+    required this.status,
+    required this.createdAt,
+    this.estimatedDeliveryTime,
+    this.paymentMethod,
+    this.isRecurring = false,
+    this.assignedDelivererId,
+  }) : orderId = orderId ?? const Uuid().v4();
+
+  factory Order.fromJson(Map<String, dynamic> json) {
+    return Order(
+      orderId: json['order_id'],
+      userId: json['user_id'],
+      supplierId: json['supplier_id'],
+      supplierLocationId: json['supplier_location_id'] as String?,
+      category: json['category'],
+      details: OrderDetails.fromJson(json['details'] as Map<String, dynamic>, json['category']),
+      deliveryAddress: DeliveryAddress.fromJson(json['delivery_address'] as Map<String, dynamic>),
+      schedule: Schedule.fromJson(json['schedule'] as Map<String, dynamic>),
+      instructions: json['instructions'],
+      status: json['status'],
+      createdAt: DateTime.parse(json['created_at']),
+      estimatedDeliveryTime: json['estimated_delivery_time'] != null
+          ? DateTime.parse(json['estimated_delivery_time'])
+          : null,
+      paymentMethod: json['payment_method'] as String?,
+      isRecurring: json['is_recurring'] as bool? ?? false,
+      assignedDelivererId: json['assigned_deliverer_id'] as String?,
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'order_id': orderId,
+      'user_id': userId,
+      'supplier_id': supplierId,
+      'supplier_location_id': supplierLocationId,
+      'category': category,
+      'details': details.toJson(category),
+      'delivery_address': deliveryAddress.toJson(),
+      'schedule': schedule.toJson(),
+      'instructions': instructions,
+      'status': status,
+      'created_at': createdAt.toIso8601String(),
+      'estimated_delivery_time': estimatedDeliveryTime?.toIso8601String(),
+      'payment_method': paymentMethod,
+      'is_recurring': isRecurring,
+      'assigned_deliverer_id': assignedDelivererId,
+    };
+  }
+
+  Order copyWith({
+    String? orderId,
+    String? userId,
+    String? supplierId,
+    String? supplierLocationId,
+    String? category,
+    OrderDetails? details,
+    DeliveryAddress? deliveryAddress,
+    Schedule? schedule,
+    String? instructions,
+    String? status,
+    DateTime? createdAt,
+    DateTime? estimatedDeliveryTime,
+    String? paymentMethod,
+    bool? isRecurring,
+    String? assignedDelivererId,
+  }) {
+    return Order(
+      orderId: orderId ?? this.orderId,
+      userId: userId ?? this.userId,
+      supplierId: supplierId ?? this.supplierId,
+      supplierLocationId: supplierLocationId ?? this.supplierLocationId,
+      category: category ?? this.category,
+      details: details ?? this.details,
+      deliveryAddress: deliveryAddress ?? this.deliveryAddress,
+      schedule: schedule ?? this.schedule,
+      instructions: instructions ?? this.instructions,
+      status: status ?? this.status,
+      createdAt: createdAt ?? this.createdAt,
+      estimatedDeliveryTime: estimatedDeliveryTime ?? this.estimatedDeliveryTime,
+      paymentMethod: paymentMethod ?? this.paymentMethod,
+      isRecurring: isRecurring ?? this.isRecurring,
+      assignedDelivererId: assignedDelivererId ?? this.assignedDelivererId,
+    );
+  }
+}
+
+class OrderDetails {
+  final double? liters;
+  final double? pricePerLiter;
+  final OrderItem? item;
+  final String? type;
+  final int? bags;
+  final double? basePrice;
+  final double? additionalBagPrice;
+  final int? additionalBags;
+  final double? pricePerBag;
+  final int? trips;
+  final double? pricePerTrip;
+  final double deliveryFee;
+  final double totalCost;
+
+  OrderDetails({
+    this.liters,
+    this.pricePerLiter,
+    this.item,
+    this.type,
+    this.bags,
+    this.basePrice,
+    this.additionalBagPrice,
+    this.additionalBags,
+    this.pricePerBag,
+    this.trips,
+    this.pricePerTrip,
+    required this.deliveryFee,
+    required this.totalCost,
+  });
+
+  factory OrderDetails.fromJson(Map<String, dynamic> json, String category) {
+    switch (category) {
+      case 'Clean Water Services':
+        return OrderDetails(
+          liters: (json['liters'] as num?)?.toDouble(),
+          pricePerLiter: (json['price_per_liter'] as num?)?.toDouble(),
+          deliveryFee: (json['delivery_fee'] as num).toDouble(),
+          totalCost: (json['total_cost'] as num).toDouble(),
+        );
+      case 'Gas Supply and Refill':
+      case 'Drinking Water':
+        return OrderDetails(
+          item: json['item'] != null ? OrderItem.fromJson(json['item'] as Map<String, dynamic>) : null,
+          deliveryFee: (json['delivery_fee'] as num).toDouble(),
+          totalCost: (json['total_cost'] as num).toDouble(),
+        );
+      case 'Garbage Disposal':
+        return OrderDetails(
+          type: json['type'],
+          bags: json['bags'] as int?,
+          basePrice: (json['base_price'] as num?)?.toDouble(),
+          additionalBagPrice: (json['additional_bag_price'] as num?)?.toDouble(),
+          additionalBags: json['additional_bags'] as int?,
+          pricePerBag: (json['price_per_bag'] as num?)?.toDouble(),
+          deliveryFee: (json['delivery_fee'] as num).toDouble(),
+          totalCost: (json['total_cost'] as num).toDouble(),
+        );
+      case 'Toilet/Latrine/Septic Tank Emptying':
+        return OrderDetails(
+          trips: json['trips'] as int?,
+          pricePerTrip: (json['price_per_trip'] as num?)?.toDouble(),
+          deliveryFee: (json['delivery_fee'] as num).toDouble(),
+          totalCost: (json['total_cost'] as num).toDouble(),
+        );
+      default:
+        return OrderDetails(
+          deliveryFee: (json['delivery_fee'] as num).toDouble(),
+          totalCost: (json['total_cost'] as num).toDouble(),
+        );
+    }
+  }
+
+  Map<String, dynamic> toJson(String category) {
+    final json = <String, dynamic>{
+      'delivery_fee': deliveryFee,
+      'total_cost': totalCost,
+    };
+    if (liters != null) json['liters'] = liters;
+    if (pricePerLiter != null) json['price_per_liter'] = pricePerLiter;
+    if (item != null) json['item'] = item!.toJson();
+    if (type != null) json['type'] = type;
+    if (bags != null) json['bags'] = bags;
+    if (basePrice != null) json['base_price'] = basePrice;
+    if (additionalBagPrice != null) json['additional_bag_price'] = additionalBagPrice;
+    if (additionalBags != null) json['additional_bags'] = additionalBags;
+    if (pricePerBag != null) json['price_per_bag'] = pricePerBag;
+    if (trips != null) json['trips'] = trips;
+    if (pricePerTrip != null) json['price_per_trip'] = pricePerTrip;
+    return json;
+  }
+}
+
+class OrderItem {
+  final String type;
+  final String? brand;
+  final String? size;
+  final int quantity;
+  final double price;
+  final String? name;
+
+  OrderItem({
+    required this.type,
+    this.brand,
+    this.size,
+    required this.quantity,
+    required this.price,
+    this.name,
+  });
+
+  factory OrderItem.fromJson(Map<String, dynamic> json) {
+    return OrderItem(
+      type: json['type'],
+      brand: json['brand'],
+      size: json['size'],
+      quantity: json['quantity'] as int,
+      price: (json['price'] as num).toDouble(),
+      name: json['name'],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    final json = <String, dynamic>{
+      'type': type,
+      'quantity': quantity,
+      'price': price,
+    };
+    if (brand != null) json['brand'] = brand;
+    if (size != null) json['size'] = size;
+    if (name != null) json['name'] = name;
+    return json;
+  }
+}
+
+class DeliveryAddress {
+  final String address;
+  final Coordinates coordinates; // Using Coordinates from supplier.dart
+
+  DeliveryAddress({required this.address, required this.coordinates});
+
+  factory DeliveryAddress.fromJson(Map<String, dynamic> json) {
+    return DeliveryAddress(
+      address: json['address'],
+      coordinates: Coordinates.fromJson(json['coordinates'] as Map<String, dynamic>),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'address': address,
+      'coordinates': coordinates.toJson(),
+    };
+  }
+}
+
+class Schedule { // Renamed from OrderSchedule in previous updates to match your provided code
+  final String type;
+  final String? dateTime;
+  final String? day;
+  final String? time;
+  final int? dayOfMonth;
+
+  Schedule({
+    required this.type,
+    this.dateTime,
+    this.day,
+    this.time,
+    this.dayOfMonth,
+  });
+
+  factory Schedule.fromJson(Map<String, dynamic> json) {
+    return Schedule(
+      type: json['type'],
+      dateTime: json['date_time'],
+      day: json['day'],
+      time: json['time'],
+      dayOfMonth: json['day_of_month'] as int?,
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    final json = <String, dynamic>{'type': type};
+    if (dateTime != null) json['date_time'] = dateTime;
+    if (day != null) json['day'] = day;
+    if (time != null) json['time'] = time;
+    if (dayOfMonth != null) json['day_of_month'] = dayOfMonth;
+    return json;
+  }
+}
+
+
+amenities_deliverer_app/lib/models/supplier.dart: (Simplified for deliverer app)
+
+import 'package:uuid/uuid.dart';
+
+/// Represents a geographic coordinate (latitude and longitude).
+class Coordinates {
+  final double lat;
+  final double lon;
+
+  Coordinates({required this.lat, required this.lon});
+
+  factory Coordinates.fromJson(Map<String, dynamic> json) {
+    return Coordinates(
+      lat: (json['lat'] as num).toDouble(),
+      lon: (json['lon'] as num).toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'lat': lat,
+      'lon': lon,
+    };
+  }
+}
+
+/// Represents the pricing structure for a supplier's services.
+class Pricing {
+  final double? pricePerLiter;
+  final double? deliveryFeePerKm;
+  // Other pricing details can be omitted for deliverer app if not needed
+  final List<CylinderPricing>? cylinders;
+  final List<AccessoryPricing>? accessories;
+  final List<BottlePricing>? bottles;
+  final CollectionPricing? collection;
+  final double? pricePerBag;
+  final double? pricePerTrip;
+
+
+  Pricing({
+    this.pricePerLiter,
+    this.deliveryFeePerKm,
+    this.cylinders,
+    this.accessories,
+    this.bottles,
+    this.collection,
+    this.pricePerBag,
+    this.pricePerTrip,
+  });
+
+  factory Pricing.fromJson(Map<String, dynamic> json) {
+    return Pricing(
+      pricePerLiter: (json['price_per_liter'] as num?)?.toDouble(),
+      deliveryFeePerKm: (json['delivery_fee_per_km'] as num?)?.toDouble(),
+      cylinders: (json['cylinders'] as List<dynamic>?)
+          ?.map((e) => CylinderPricing.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      accessories: (json['accessories'] as List<dynamic>?)
+          ?.map((e) => AccessoryPricing.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      bottles: (json['bottles'] as List<dynamic>?)
+          ?.map((e) => BottlePricing.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      collection: json['collection'] != null
+          ? CollectionPricing.fromJson(json['collection'] as Map<String, dynamic>)
+          : null,
+      pricePerBag: (json['price_per_bag'] as num?)?.toDouble(),
+      pricePerTrip: (json['price_per_trip'] as num?)?.toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'price_per_liter': pricePerLiter,
+      'delivery_fee_per_km': deliveryFeePerKm,
+      'cylinders': cylinders?.map((e) => e.toJson()).toList(),
+      'accessories': accessories?.map((e) => e.toJson()).toList(),
+      'bottles': bottles?.map((e) => e.toJson()).toList(),
+      'collection': collection?.toJson(),
+      'price_per_bag': pricePerBag,
+      'price_per_trip': pricePerTrip,
+    };
+  }
+}
+
+class CylinderPricing {
+  final String brand;
+  final String size;
+  final double newPrice;
+  final double refillPrice;
+
+  CylinderPricing({
+    required this.brand,
+    required this.size,
+    required this.newPrice,
+    required this.refillPrice,
+  });
+
+  factory CylinderPricing.fromJson(Map<String, dynamic> json) {
+    return CylinderPricing(
+      brand: json['brand'],
+      size: json['size'],
+      newPrice: (json['new_price'] as num).toDouble(),
+      refillPrice: (json['refill_price'] as num).toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'brand': brand,
+      'size': size,
+      'new_price': newPrice,
+      'refill_price': refillPrice,
+    };
+  }
+}
+
+/// Represents pricing for accessories.
+class AccessoryPricing {
+  final String name;
+  final double price;
+
+  AccessoryPricing({required this.name, required this.price});
+
+  factory AccessoryPricing.fromJson(Map<String, dynamic> json) {
+    return AccessoryPricing(
+      name: json['name'],
+      price: (json['price'] as num).toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'name': name,
+      'price': price,
+    };
+  }
+}
+
+/// Represents pricing for water bottles.
+class BottlePricing {
+  final String size;
+  final double newPrice;
+  final double refillPrice;
+
+  BottlePricing({
+    required this.size,
+    required this.newPrice,
+    required this.refillPrice,
+  });
+
+  factory BottlePricing.fromJson(Map<String, dynamic> json) {
+    return BottlePricing(
+      size: json['size'],
+      newPrice: (json['new_price'] as num).toDouble(),
+      refillPrice: (json['refill_price'] as num).toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'size': size,
+      'new_price': newPrice,
+      'refill_price': refillPrice,
+    };
+  }
+}
+
+/// Represents pricing for garbage collection services.
+class CollectionPricing {
+  final double basePrice;
+  final int bagsIncluded;
+  final double additionalBagPrice;
+
+  CollectionPricing({
+    required this.basePrice,
+    required this.bagsIncluded,
+    required this.additionalBagPrice,
+  });
+
+  factory CollectionPricing.fromJson(Map<String, dynamic> json) {
+    return CollectionPricing(
+      basePrice: (json['base_price'] as num).toDouble(),
+      bagsIncluded: json['bags_included'] as int,
+      additionalBagPrice: (json['additional_bag_price'] as num).toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'base_price': basePrice,
+      'bags_included': bagsIncluded,
+      'additional_bag_price': additionalBagPrice,
+    };
+  }
+}
+
+/// Represents a promotion offered by a supplier.
+class Promotion {
+  final String description;
+  final String validUntil; // ISO 8601 string
+
+  Promotion({required this.description, required this.validUntil});
+
+  factory Promotion.fromJson(Map<String, dynamic> json) {
+    return Promotion(
+      description: json['description'],
+      validUntil: json['valid_until'],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'description': description,
+      'valid_until': validUntil,
+    };
+  }
+}
+
+/// Represents an item in a supplier's product catalog.
+class ProductCatalogItem {
+  final String itemId;
+  final String type; // e.g., 'cylinder', 'bottle', 'bulk_water', 'collection', 'emptying_trip', 'accessory'
+  final String? name; // For accessories or general items
+  final String? brand; // For gas cylinders, etc.
+  final String? size; // For gas cylinders, water bottles
+  final double? price; // Base price for the item/service
+  final double? newPrice; // For new cylinders/bottles
+  final double? refillPrice; // For refills of cylinders/bottles
+  final double? pricePerLiter; // For clean water services
+  final double? pricePerTrip; // For septic tank emptying
+  final double? basePrice; // For garbage collection (e.g., for a fixed number of bags)
+  final int? bagsIncluded; // For garbage collection
+  final double? additionalBagPrice; // For garbage collection beyond included bags
+  final double? pricePerBag; // For garbage disposal (bags only)
+  final double? emptyBottlePrice; // For drinking water (empty bottle)
+  final double? emptyCylinderPrice; // For gas supply (empty cylinder)
+
+
+  ProductCatalogItem({
+    String? itemId,
+    required this.type,
+    this.name,
+    this.brand,
+    this.size,
+    this.price,
+    this.newPrice,
+    this.refillPrice,
+    this.pricePerLiter,
+    this.pricePerTrip,
+    this.basePrice,
+    this.bagsIncluded,
+    this.additionalBagPrice,
+    this.pricePerBag,
+    this.emptyBottlePrice,
+    this.emptyCylinderPrice,
+  }) : itemId = itemId ?? const Uuid().v4();
+
+  factory ProductCatalogItem.fromJson(Map<String, dynamic> json) {
+    // Determine the type and parse accordingly
+    final type = json['type'] as String;
+    switch (type) {
+      case 'cylinder':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          brand: json['brand'],
+          size: json['size'],
+          newPrice: (json['new_price'] as num?)?.toDouble(),
+          refillPrice: (json['refill_price'] as num?)?.toDouble(),
+          emptyCylinderPrice: (json['empty_cylinder_price'] as num?)?.toDouble(), // Here it is
+        );
+      case 'bottle':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          size: json['size'],
+          newPrice: (json['new_price'] as num?)?.toDouble(),
+          refillPrice: (json['refill_price'] as num?)?.toDouble(),
+          emptyBottlePrice: (json['empty_bottle_price'] as num?)?.toDouble(), // Here it is
+        );
+      case 'bulk_water':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          name: json['name'],
+          pricePerLiter: (json['price_per_liter'] as num?)?.toDouble(),
+        );
+      case 'emptying_trip':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          pricePerTrip: (json['price_per_trip'] as num?)?.toDouble(),
+        );
+      case 'collection':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          basePrice: (json['base_price'] as num?)?.toDouble(),
+          bagsIncluded: json['bags_included'] as int?,
+          additionalBagPrice: (json['additional_bag_price'] as num?)?.toDouble(),
+        );
+      case 'bags_only':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          pricePerBag: (json['price_per_bag'] as num?)?.toDouble(),
+        );
+      case 'accessory':
+        return ProductCatalogItem(
+          itemId: json['item_id'],
+          type: type,
+          name: json['name'],
+          price: (json['price'] as num?)?.toDouble(),
+        );
+      default:
+        throw ArgumentError('Unknown product catalog item type: $type');
+    }
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> json = {'type': type, 'item_id': itemId};
+    switch (type) {
+      case 'cylinder':
+        json['brand'] = brand;
+        json['size'] = size;
+        json['new_price'] = newPrice;
+        json['refill_price'] = refillPrice;
+        json['empty_cylinder_price'] = emptyCylinderPrice; // Here it is
+        break;
+      case 'bottle':
+        json['size'] = size;
+        json['new_price'] = newPrice;
+        json['refill_price'] = refillPrice;
+        json['empty_bottle_price'] = emptyBottlePrice; // Here it is
+        break;
+      case 'bulk_water':
+        json['name'] = name;
+        json['price_per_liter'] = pricePerLiter;
+        break;
+      case 'emptying_trip':
+        json['price_per_trip'] = pricePerTrip;
+        break;
+      case 'collection':
+        json['base_price'] = basePrice;
+        json['bags_included'] = bagsIncluded;
+        json['additional_bag_price'] = additionalBagPrice;
+        break;
+      case 'bags_only':
+        json['price_per_bag'] = pricePerBag;
+        break;
+      case 'accessory':
+        json['name'] = name;
+        json['price'] = price;
+        break;
+    }
+    return json;
+  }
+
+  ProductCatalogItem copyWith({
+    String? itemId,
+    String? type,
+    String? name,
+    String? brand,
+    String? size,
+    double? price,
+    double? newPrice,
+    double? refillPrice,
+    double? pricePerLiter,
+    double? pricePerTrip,
+    double? basePrice,
+    int? bagsIncluded,
+    double? additionalBagPrice,
+    double? pricePerBag,
+    double? emptyBottlePrice,
+    double? emptyCylinderPrice,
+  }) {
+    return ProductCatalogItem(
+      itemId: itemId ?? this.itemId,
+      type: type ?? this.type,
+      name: name ?? this.name,
+      brand: brand ?? this.brand,
+      size: size ?? this.size,
+      price: price ?? this.price,
+      newPrice: newPrice ?? this.newPrice,
+      refillPrice: refillPrice ?? this.refillPrice,
+      pricePerLiter: pricePerLiter ?? this.pricePerLiter,
+      pricePerTrip: pricePerTrip ?? this.pricePerTrip,
+      basePrice: basePrice ?? this.basePrice,
+      bagsIncluded: bagsIncluded ?? this.bagsIncluded,
+      additionalBagPrice: additionalBagPrice ?? this.additionalBagPrice,
+      pricePerBag: pricePerBag ?? this.pricePerBag,
+      emptyBottlePrice: emptyBottlePrice ?? this.emptyBottlePrice,
+      emptyCylinderPrice: emptyCylinderPrice ?? this.emptyCylinderPrice,
+    );
+  }
+}
+
+/// Represents a specific location/branch for a supplier.
+class SupplierLocation {
+  final String locationId;
+  final String address;
+  final Coordinates coordinates;
+  final String locationName; // e.g., "Syokimau Branch"
+  final List<ProductCatalogItem> productCatalog;
+
+  SupplierLocation({
+    String? locationId,
+    required this.address,
+    required this.coordinates,
+    required this.locationName,
+    required this.productCatalog,
+  }) : locationId = locationId ?? const Uuid().v4();
+
+  factory SupplierLocation.fromJson(Map<String, dynamic> json) {
+    return SupplierLocation(
+      locationId: json['location_id'],
+      address: json['address'],
+      coordinates: Coordinates.fromJson(json['coordinates'] as Map<String, dynamic>),
+      locationName: json['location_name'],
+      productCatalog: (json['product_catalog'] as List<dynamic>?)
+              ?.map((e) => ProductCatalogItem.fromJson(e as Map<String, dynamic>))
+              .toList() ??
+          [],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'location_id': locationId,
+      'address': address,
+      'coordinates': coordinates.toJson(),
+      'location_name': locationName,
+      'product_catalog': productCatalog.map((e) => e.toJson()).toList(),
+    };
+  }
+
+  SupplierLocation copyWith({
+    String? locationId,
+    String? address,
+    Coordinates? coordinates,
+    String? locationName,
+    List<ProductCatalogItem>? productCatalog,
+  }) {
+    return SupplierLocation(
+      locationId: locationId ?? this.locationId,
+      address: address ?? this.address,
+      coordinates: coordinates ?? this.coordinates,
+      locationName: locationName ?? this.locationName,
+      productCatalog: productCatalog ?? this.productCatalog,
+    );
+  }
+}
+
+/// Main Supplier model.
+class Supplier {
+  final String supplierId;
+  final String name;
+  final String category;
+  final String contactPhone;
+  final String imageUrl;
+  final double averageRating;
+  final int reviewCount;
+  final Pricing pricing; // General pricing, could be overridden by location-specific pricing
+  final List<Promotion> promotions;
+  final Availability availability;
+  final String createdAt;
+  final String email; // Added email for login
+  final String password; // Added password for login (for mock purposes)
+  final String? token; // Added token for authentication state management
+  final List<SupplierLocation> locations; // New: List of supplier locations
+
+  Supplier({
+    String? supplierId,
+    required this.name,
+    required this.category,
+    required this.contactPhone,
+    required this.imageUrl,
+    required this.averageRating,
+    required this.reviewCount,
+    required this.pricing,
+    required this.promotions,
+    required this.availability,
+    required this.createdAt,
+    required this.email,
+    required this.password,
+    this.token, // Initialize token
+    required this.locations, // Initialize locations
+  }) : supplierId = supplierId ?? const Uuid().v4();
+
+  factory Supplier.fromJson(Map<String, dynamic> json) {
+    return Supplier(
+      supplierId: json['supplier_id'],
+      name: json['name'],
+      category: json['category'],
+      contactPhone: json['contact_phone'],
+      imageUrl: json['image_url'],
+      averageRating: (json['average_rating'] as num).toDouble(),
+      reviewCount: json['review_count'] as int,
+      pricing: Pricing.fromJson(json['pricing'] as Map<String, dynamic>),
+      promotions: (json['promotions'] as List<dynamic>?)
+              ?.map((e) => Promotion.fromJson(e as Map<String, dynamic>))
+              .toList() ??
+          [],
+      availability: Availability.fromJson(json['availability'] as Map<String, dynamic>),
+      createdAt: json['created_at'],
+      email: json['email'],
+      password: json['password'],
+      token: json['token'], // Parse token from JSON
+      locations: (json['locations'] as List<dynamic>?)
+              ?.map((e) => SupplierLocation.fromJson(e as Map<String, dynamic>))
+              .toList() ??
+          [],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'supplier_id': supplierId,
+      'name': name,
+      'category': category,
+      'contact_phone': contactPhone,
+      'image_url': imageUrl,
+      'average_rating': averageRating,
+      'review_count': reviewCount,
+      'pricing': pricing.toJson(),
+      'promotions': promotions.map((e) => e.toJson()).toList(),
+      'availability': availability.toJson(),
+      'created_at': createdAt,
+      'email': email,
+      'password': password,
+      'token': token, // Include token in JSON
+      'locations': locations.map((e) => e.toJson()).toList(), // Include locations
+    };
+  }
+
+  Supplier copyWith({
+    String? supplierId,
+    String? name,
+    String? category,
+    String? contactPhone,
+    String? imageUrl,
+    double? averageRating,
+    int? reviewCount,
+    Pricing? pricing,
+    List<Promotion>? promotions,
+    Availability? availability,
+    String? createdAt,
+    String? email,
+    String? password,
+    String? token,
+    List<SupplierLocation>? locations,
+  }) {
+    return Supplier(
+      supplierId: supplierId ?? this.supplierId,
+      name: name ?? this.name,
+      category: category ?? this.category,
+      contactPhone: contactPhone ?? this.contactPhone,
+      imageUrl: imageUrl ?? this.imageUrl,
+      averageRating: averageRating ?? this.averageRating,
+      reviewCount: reviewCount ?? this.reviewCount,
+      pricing: pricing ?? this.pricing,
+      promotions: promotions ?? this.promotions,
+      availability: availability ?? this.availability,
+      createdAt: createdAt ?? this.createdAt,
+      email: email ?? this.email,
+      password: password ?? this.password,
+      token: token ?? this.token,
+      locations: locations ?? this.locations,
+    );
+  }
+}
+
+/// Represents the availability schedule of a supplier.
+class Availability {
+  final List<String> days;
+  final String hours;
+
+  Availability({required this.days, required this.hours});
+
+  factory Availability.fromJson(Map<String, dynamic> json) {
+    return Availability(
+      days: List<String>.from(json['days'] as List<dynamic>),
+      hours: json['hours'],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'days': days,
+      'hours': hours,
+    };
+  }
+}
+
+amenities_deliverer_app/lib/providers/deliverer_auth_provider.dart: (NEW file)
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:amenities_deliverer_app/models/deliverer.dart';
+import 'package:amenities_deliverer_app/services/mock_deliverer_auth_service.dart';
+import 'package:amenities_deliverer_app/services/preferences_service.dart';
+
+// Auth Provider for Deliverers
+final delivererAuthProvider = StateNotifierProvider<DelivererAuthNotifier, Deliverer?>((ref) {
+  return DelivererAuthNotifier(ref.read(preferencesServiceProvider), MockDelivererAuthService());
+});
+
+class DelivererAuthNotifier extends StateNotifier<Deliverer?> {
+  final PreferencesService _preferencesService;
+  final MockDelivererAuthService _authService;
+  static const String _delivererTokenKey = 'deliverer_token';
+
+  DelivererAuthNotifier(this._preferencesService, this._authService) : super(null) {
+    _checkLoginStatus();
+  }
+
+  /// Checks if a deliverer is already logged in from previous sessions.
+  Future<void> _checkLoginStatus() async {
+    final token = await _preferencesService.getString(_delivererTokenKey);
+    if (token != null) {
+      try {
+        final deliverer = await _authService.checkLoginStatus(token);
+        if (deliverer != null) {
+          state = deliverer;
+        } else {
+          await _preferencesService.remove(_delivererTokenKey); // Clear invalid token
+        }
+      } catch (e) {
+        print('Error checking deliverer login status: $e');
+        await _preferencesService.remove(_delivererTokenKey); // Clear token on error
+      }
+    }
+  }
+
+  /// Handles deliverer login.
+  Future<void> login(String email, String password) async {
+    try {
+      final deliverer = await _authService.login(email, password);
+      state = deliverer;
+      // In a real app, deliverer.token would be populated by the backend
+      // For mock, we'll just use a dummy token
+      await _preferencesService.setString(_delivererTokenKey, deliverer.delivererId); // Use ID as dummy token
+    } catch (e) {
+      rethrow;
+    }
+  }
+
+  /// Logs out the current deliverer.
+  Future<void> logout() async {
+    if (state == null) return;
+    try {
+      // In a real app, this would invalidate the token on the backend
+      await _preferencesService.remove(_delivererTokenKey);
+      state = null;
+    } catch (e) {
+      rethrow;
+    }
+  }
+}
+
+amenities_deliverer_app/lib/providers/deliverer_orders_provider.dart: (NEW file)
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:amenities_deliverer_app/models/order.dart';
+import 'package:amenities_deliverer_app/services/mock_deliverer_order_service.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+
+/// Provider for managing orders assigned to the current deliverer.
+final delivererOrdersProvider = StateNotifierProvider.autoDispose<DelivererOrdersNotifier, AsyncValue<List<Order>>>((ref) {
+  final currentDelivererId = ref.watch(delivererAuthProvider.select((deliverer) => deliverer?.delivererId));
+  return DelivererOrdersNotifier(ref.read(mockDelivererOrderServiceProvider), currentDelivererId);
+});
+
+class DelivererOrdersNotifier extends StateNotifier<AsyncValue<List<Order>>> {
+  final MockDelivererOrderService _orderService;
+  final String? _delivererId;
+
+  DelivererOrdersNotifier(this._orderService, this._delivererId) : super(const AsyncValue.loading()) {
+    if (_delivererId != null) {
+      fetchAssignedOrders();
+    } else {
+      state = AsyncValue.error('No deliverer logged in to load orders', StackTrace.current);
+    }
+  }
+
+  /// Fetches all orders assigned to the logged-in deliverer.
+  Future<void> fetchAssignedOrders() async {
+    if (_delivererId == null) {
+      state = AsyncValue.error('No deliverer ID available to fetch orders', StackTrace.current);
+      return;
+    }
+    state = const AsyncValue.loading();
+    try {
+      final orders = await _orderService.getAssignedOrders(_delivererId!);
+      state = AsyncValue.data(orders);
+    } catch (e, stack) {
+      state = AsyncValue.error(e, stack);
+    }
+  }
+
+  /// Updates the status of a specific order.
+  Future<void> updateOrderStatus(String orderId, String newStatus) async {
+    if (_delivererId == null) {
+      state = AsyncValue.error('No deliverer logged in to update order status', StackTrace.current);
+      return;
+    }
+    try {
+      await _orderService.updateOrderStatus(orderId, newStatus);
+      await fetchAssignedOrders(); // Refresh to get updated list
+    } catch (e, stack) {
+      state = AsyncValue.error(e, stack);
+    }
+  }
+
+  /// Updates the deliverer's current location (mock).
+  Future<void> updateDelivererLocation(String delivererId, double lat, double lon) async {
+    try {
+      await _orderService.updateDelivererLocation(delivererId, lat, lon);
+      // No need to refetch orders, but can update deliverer profile if needed
+    } catch (e, stack) {
+      print('Error updating deliverer location: $e, $stack');
+    }
+  }
+}
+
+amenities_deliverer_app/lib/providers/deliverer_profile_provider.dart: (NEW file)
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:amenities_deliverer_app/models/deliverer.dart';
+import 'package:amenities_deliverer_app/models/supplier.dart'; // For Supplier model
+import 'package:amenities_deliverer_app/services/mock_deliverer_data_service.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+
+/// Represents the deliverer's profile and their associated supplier's basic info.
+class DelivererProfile {
+  final Deliverer deliverer;
+  final Supplier? supplier; // Basic supplier info
+
+  DelivererProfile({required this.deliverer, this.supplier});
+}
+
+/// Provider for managing the current deliverer's profile and associated supplier info.
+final delivererProfileProvider = StateNotifierProvider.autoDispose<DelivererProfileNotifier, AsyncValue<DelivererProfile>>((ref) {
+  final currentDeliverer = ref.watch(delivererAuthProvider);
+  return DelivererProfileNotifier(ref.read(mockDelivererDataServiceProvider), currentDeliverer);
+});
+
+class DelivererProfileNotifier extends StateNotifier<AsyncValue<DelivererProfile>> {
+  final MockDelivererDataService _delivererDataService;
+  final Deliverer? _currentDeliverer;
+
+  DelivererProfileNotifier(this._delivererDataService, this._currentDeliverer) : super(const AsyncValue.loading()) {
+    if (_currentDeliverer != null) {
+      fetchDelivererProfile();
+    } else {
+      state = AsyncValue.error('No deliverer logged in', StackTrace.current);
+    }
+  }
+
+  /// Fetches the deliverer's profile and their supplier's basic info.
+  Future<void> fetchDelivererProfile() async {
+    if (_currentDeliverer == null) {
+      state = AsyncValue.error('No deliverer ID available to fetch profile', StackTrace.current);
+      return;
+    }
+    state = const AsyncValue.loading();
+    try {
+      final deliverer = await _delivererDataService.getDelivererProfile(_currentDeliverer!.delivererId);
+      final supplier = await _delivererDataService.getSupplierInfo(deliverer.supplierId);
+      state = AsyncValue.data(DelivererProfile(deliverer: deliverer, supplier: supplier));
+    } catch (e, stack) {
+      state = AsyncValue.error(e, stack);
+    }
+  }
+
+  /// Updates the deliverer's status.
+  Future<void> updateDelivererStatus(String newStatus) async {
+    if (_currentDeliverer == null) {
+      state = AsyncValue.error('No deliverer logged in to update status', StackTrace.current);
+      return;
+    }
+    try {
+      await _delivererDataService.updateDelivererStatus(_currentDeliverer!.delivererId, newStatus);
+      await fetchDelivererProfile(); // Refresh profile
+    } catch (e, stack) {
+      state = AsyncValue.error(e, stack);
+    }
+  }
+}
+
+amenities_deliverer_app/lib/providers/locale_provider.dart: (Same as supplier app)
+
+import 'package:amenities_deliverer_app/services/preferences_service.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+final localeProvider =
+    StateNotifierProvider<LocaleNotifier, Locale>((ref) {
+  return LocaleNotifier(ref.read(preferencesServiceProvider));
+});
+
+class LocaleNotifier extends StateNotifier<Locale> {
+  final PreferencesService _preferencesService;
+
+  LocaleNotifier(this._preferencesService)
+      : super(const Locale('en')) {
+    _loadLocale();
+  }
+
+  Future<void> _loadLocale() async {
+    final languageCode =
+        await _preferencesService.getLanguageCode() ?? 'en';
+    state = Locale(languageCode);
+  }
+
+  Future<void> setLocale(Locale locale) async {
+    state = locale;
+    await _preferencesService.setLanguageCode(locale.languageCode);
+  }
+}
+
+extension PreferencesServiceLocale on PreferencesService {
+  static const _languageCodeKey = 'language_code';
+
+  Future<String?> getLanguageCode() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getString(_languageCodeKey);
+  }
+
+  Future<void> setLanguageCode(String languageCode) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_languageCodeKey, languageCode);
+  }
+}
+
+amenities_deliverer_app/lib/providers/theme_provider.dart: (Same as supplier app)
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:amenities_deliverer_app/services/preferences_service.dart';
+
+final themeProvider = StateNotifierProvider<ThemeNotifier, ThemeMode>((ref) {
+  return ThemeNotifier(ref.read(preferencesServiceProvider));
+});
+
+class ThemeNotifier extends StateNotifier<ThemeMode> {
+  final PreferencesService _preferencesService;
+
+  ThemeNotifier(this._preferencesService) : super(ThemeMode.system) {
+    _loadTheme();
+  }
+
+  Future<void> _loadTheme() async {
+    final themeString = await _preferencesService.getTheme();
+    state = _themeModeFromString(themeString);
+  }
+
+  Future<void> setTheme(ThemeMode themeMode) async {
+    state = themeMode;
+    await _preferencesService.setTheme(themeMode.toString());
+  }
+
+  ThemeMode _themeModeFromString(String? themeString) {
+    switch (themeString) {
+      case 'ThemeMode.light':
+        return ThemeMode.light;
+      case 'ThemeMode.dark':
+        return ThemeMode.dark;
+      default:
+        return ThemeMode.system;
+    }
+  }
+}
+
+amenities_deliverer_app/lib/screens/deliverer_home_screen.dart: (NEW file)
+
+import 'package:amenities_deliverer_app/l10n/app_localizations.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_orders_provider.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_profile_provider.dart';
+import 'package:amenities_deliverer_app/utilities/navigation_service.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
+import 'package:lottie/lottie.dart';
+
+class DelivererHomeScreen extends ConsumerStatefulWidget {
+  const DelivererHomeScreen({super.key});
+
+  @override
+  _DelivererHomeScreenState createState() => _DelivererHomeScreenState();
+}
+
+class _DelivererHomeScreenState extends ConsumerState<DelivererHomeScreen> {
+  int _selectedIndex = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      // Ensure orders are fetched when entering home screen
+      ref.read(delivererOrdersProvider.notifier).fetchAssignedOrders();
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final translations = AppLocalizations.of(context)!;
+    final deliverer = ref.watch(delivererAuthProvider);
+
+    if (deliverer == null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        Navigator.pushReplacementNamed(context, NavigationService.delivererLogin);
+      });
+      return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    }
+
+    final List<Widget> _screens = [
+      _DelivererDashboardScreen(),
+      _DelivererOrdersScreen(),
+      _DelivererProfileScreenContent(),
+    ];
+
+    return Scaffold(
+      body: _screens[_selectedIndex],
+      bottomNavigationBar: BottomNavigationBar(
+        items: [
+          BottomNavigationBarItem(
+            icon: const Icon(Icons.dashboard),
+            label: 'Dashboard',
+          ),
+          BottomNavigationBarItem(
+            icon: const Icon(Icons.list_alt),
+            label: 'My Orders',
+          ),
+          BottomNavigationBarItem(
+            icon: const Icon(Icons.person),
+            label: 'Profile',
+          ),
+        ],
+        currentIndex: _selectedIndex,
+        selectedItemColor: Theme.of(context).primaryColor,
+        unselectedItemColor: Colors.grey,
+        onTap: (index) {
+          setState(() {
+            _selectedIndex = index;
+          });
+        },
+      ),
+    );
+  }
+}
+
+class _DelivererDashboardScreen extends ConsumerWidget {
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final translations = AppLocalizations.of(context)!;
+    final delivererProfileState = ref.watch(delivererProfileProvider);
+    final assignedOrdersState = ref.watch(delivererOrdersProvider);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: delivererProfileState.when(
+          data: (profile) => Text('Welcome, ${profile.deliverer.firstName}!', style: Theme.of(context).textTheme.titleLarge),
+          loading: () => Text('Loading...', style: Theme.of(context).textTheme.titleLarge),
+          error: (e, s) => Text('Error', style: Theme.of(context).textTheme.titleLarge),
+        ),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.logout),
+            onPressed: () async {
+              await ref.read(delivererAuthProvider.notifier).logout();
+              Navigator.pushReplacementNamed(context, NavigationService.delivererLogin);
+            },
+          ),
+        ],
+      ),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            delivererProfileState.when(
+              data: (profile) => Card(
+                elevation: 4,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                child: Padding(
+                  padding: const EdgeInsets.all(16.0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('Your Status:', style: Theme.of(context).textTheme.titleMedium),
+                      Text(profile.deliverer.status.replaceAll('_', ' ').toTitleCase(),
+                          style: Theme.of(context).textTheme.bodyLarge?.copyWith(fontWeight: FontWeight.bold)),
+                      const SizedBox(height: 16),
+                      Text('Your Supplier:', style: Theme.of(context).textTheme.titleMedium),
+                      if (profile.supplier != null)
+                        Text(
+                          '${profile.supplier!.name} (${profile.supplier!.category})',
+                          style: Theme.of(context).textTheme.bodyLarge,
+                        )
+                      else
+                        Text('Supplier information not available.', style: Theme.of(context).textTheme.bodyMedium),
+                      const SizedBox(height: 16),
+                      SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                          icon: const Icon(Icons.person),
+                          label: Text('View My Profile'),
+                          onPressed: () {
+                            // Navigate to profile tab
+                            DefaultTabController.of(context)?.animateTo(2); // Assuming profile is at index 2
+                          },
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              loading: () => const Center(child: CircularProgressIndicator()),
+              error: (e, s) => Center(child: Text('Error loading profile: $e')),
+            ),
+            const SizedBox(height: 24),
+            Text(
+              'Assigned Orders',
+              style: Theme.of(context).textTheme.titleLarge,
+            ),
+            const SizedBox(height: 16),
+            assignedOrdersState.when(
+              data: (orders) {
+                final activeOrders = orders.where((order) => order.status == 'In Progress' || order.status == 'Waiting for Confirmation').toList();
+                if (activeOrders.isEmpty) {
+                  return Center(
+                    child: Column(
+                      children: [
+                        Lottie.asset('assets/animations/no_data.json', height: 150),
+                        Text('No active assigned orders at the moment.', style: Theme.of(context).textTheme.bodyMedium),
+                      ],
+                    ),
+                  );
+                }
+                return ListView.builder(
+                  shrinkWrap: true,
+                  physics: const NeverScrollableScrollPhysics(),
+                  itemCount: activeOrders.take(3).length,
+                  itemBuilder: (context, index) {
+                    final order = activeOrders[index];
+                    return Card(
+                      margin: const EdgeInsets.only(bottom: 12),
+                      elevation: 2,
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                      child: ListTile(
+                        leading: const Icon(Icons.delivery_dining, color: Colors.green),
+                        title: Text('Order #${order.orderId.substring(0, 8)} (${order.category})', style: Theme.of(context).textTheme.titleMedium),
+                        subtitle: Text('Status: ${order.status}'),
+                        trailing: const Icon(Icons.arrow_forward_ios, size: 16),
+                        onTap: () {
+                          Navigator.pushNamed(
+                            context,
+                            NavigationService.delivererOrderDetails,
+                            arguments: {'orderId': order.orderId},
+                          );
+                        },
+                      ),
+                    );
+                  },
+                );
+              },
+              loading: () => const Center(child: CircularProgressIndicator()),
+              error: (e, s) => Center(child: Text('Error loading orders: $e')),
+            ),
+            if (assignedOrdersState.value?.length != null && assignedOrdersState.value!.length > 3)
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton(
+                  onPressed: () {
+                    // Navigate to My Orders tab
+                    DefaultTabController.of(context)?.animateTo(1);
+                  },
+                  child: Text('View All My Orders'),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _DelivererOrdersScreen extends ConsumerWidget {
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final translations = AppLocalizations.of(context)!;
+    final assignedOrdersState = ref.watch(delivererOrdersProvider);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('My Assigned Orders', style: Theme.of(context).textTheme.titleLarge),
+      ),
+      body: assignedOrdersState.when(
+        data: (orders) {
+          if (orders.isEmpty) {
+            return Center(child: Text('No assigned orders yet!', style: Theme.of(context).textTheme.bodyMedium));
+          }
+          return ListView.builder(
+            padding: const EdgeInsets.all(16.0),
+            itemCount: orders.length,
+            itemBuilder: (context, index) {
+              final order = orders[index];
+              return Card(
+                margin: const EdgeInsets.only(bottom: 12),
+                elevation: 2,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                child: ListTile(
+                  leading: const Icon(Icons.receipt_long, color: Colors.green),
+                  title: Text('Order #${order.orderId.substring(0, 8)} (${order.category})', style: Theme.of(context).textTheme.titleMedium),
+                  subtitle: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('Status: ${order.status}'),
+                      if (order.estimatedDeliveryTime != null)
+                        Text('Est. Delivery: ${DateFormat('MMM dd, hh:mm a').format(order.estimatedDeliveryTime!.toLocal())}'),
+                      Text('Delivery Address: ${order.deliveryAddress.address}'),
+                    ],
+                  ),
+                  trailing: const Icon(Icons.arrow_forward_ios, size: 16),
+                  onTap: () {
+                    Navigator.pushNamed(
+                      context,
+                      NavigationService.delivererOrderDetails,
+                      arguments: {'orderId': order.orderId},
+                    );
+                  },
+                ),
+              );
+            },
+          );
+        },
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, s) => Center(child: Text('Error loading orders: $e')),
+      ),
+    );
+  }
+}
+
+class _DelivererProfileScreenContent extends ConsumerWidget {
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final translations = AppLocalizations.of(context)!;
+    final delivererProfileState = ref.watch(delivererProfileProvider);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('My Profile', style: Theme.of(context).textTheme.titleLarge),
+      ),
+      body: delivererProfileState.when(
+        data: (profile) => SingleChildScrollView(
+          padding: const EdgeInsets.all(16.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Center(
+                child: CircleAvatar(
+                  radius: 60,
+                  // You might add an image for deliverers later
+                  child: Icon(Icons.person, size: 60),
+                ),
+              ),
+              const SizedBox(height: 24),
+              Text('Deliverer Information', style: Theme.of(context).textTheme.titleLarge),
+              const SizedBox(height: 12),
+              Card(
+                elevation: 2,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                child: Padding(
+                  padding: const EdgeInsets.all(16.0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      _buildProfileRow('Name:', '${profile.deliverer.firstName} ${profile.deliverer.lastName}'),
+                      _buildProfileRow('Email:', profile.deliverer.email),
+                      _buildProfileRow('Phone:', profile.deliverer.phoneNumber),
+                      _buildProfileRow('Status:', profile.deliverer.status.replaceAll('_', ' ').toTitleCase()),
+                      if (profile.deliverer.currentLocation != null)
+                        _buildProfileRow('Current Location:', 'Lat: ${profile.deliverer.currentLocation!.lat.toStringAsFixed(4)}, Lon: ${profile.deliverer.currentLocation!.lon.toStringAsFixed(4)}'),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 24),
+              Text('My Supplier Information', style: Theme.of(context).textTheme.titleLarge),
+              const SizedBox(height: 12),
+              if (profile.supplier != null)
+                Card(
+                  elevation: 2,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  child: Padding(
+                    padding: const EdgeInsets.all(16.0),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        _buildProfileRow('Supplier Name:', profile.supplier!.name),
+                        _buildProfileRow('Category:', profile.supplier!.category),
+                        _buildProfileRow('Contact Phone:', profile.supplier!.contactPhone),
+                      ],
+                    ),
+                  ),
+                )
+              else
+                Center(child: Text('Supplier information not available.', style: Theme.of(context).textTheme.bodyMedium)),
+              const SizedBox(height: 24),
+              SizedBox(
+                width: double.infinity,
+                child: TextButton.icon(
+                  icon: const Icon(Icons.logout, color: Colors.red),
+                  label: Text(translations.logout, style: TextStyle(color: Colors.red)),
+                  onPressed: () async {
+                    final confirm = await CustomDialogs.showConfirmationDialog(
+                      context: context,
+                      title: translations.logout,
+                      content: translations.confirmLogout,
+                    );
+                    if (confirm) {
+                      await ref.read(delivererAuthProvider.notifier).logout();
+                      Navigator.pushReplacementNamed(context, NavigationService.delivererLogin);
+                    }
+                  },
+                ),
+              ),
+            ],
+          ),
+        ),
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, s) => Center(child: Text('Error loading profile: $e')),
+      ),
+    );
+  }
+
+  Widget _buildProfileRow(String label, String value) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4.0),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            width: 120, // Fixed width for labels
+            child: Text(
+              label,
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
+          ),
+          Expanded(child: Text(value)),
+        ],
+      ),
+    );
+  }
+}
+
+extension StringExtension on String {
+  String toTitleCase() {
+    if (isEmpty) return this;
+    return split(' ').map((word) => word.isNotEmpty ? word[0].toUpperCase() + word.substring(1) : '').join(' ');
+  }
+}
+
+amenities_deliverer_app/lib/screens/deliverer_login_screen.dart: (NEW file)
+
+import 'package:amenities_deliverer_app/l10n/app_localizations.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+import 'package:amenities_deliverer_app/utilities/dialogs.dart';
+import 'package:amenities_deliverer_app/utilities/navigation_service.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+class DelivererLoginScreen extends ConsumerStatefulWidget {
+  const DelivererLoginScreen({super.key});
+
+  @override
+  _DelivererLoginScreenState createState() => _DelivererLoginScreenState();
+}
+
+class _DelivererLoginScreenState extends ConsumerState<DelivererLoginScreen> {
+  final _formKey = GlobalKey<FormState>();
+  final TextEditingController _emailController = TextEditingController();
+  final TextEditingController _passwordController = TextEditingController();
+  bool _isLoading = false;
+  bool _obscureText = true;
+
+  @override
+  void dispose() {
+    _emailController.dispose();
+    _passwordController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _handleLogin() async {
+    if (!_formKey.currentState!.validate()) return;
+
+    setState(() => _isLoading = true);
+    try {
+      await ref.read(delivererAuthProvider.notifier).login(
+            _emailController.text.trim(),
+            _passwordController.text.trim(),
+          );
+      if (mounted) {
+        CustomDialogs.showSuccessDialog(
+          context: context,
+          title: AppLocalizations.of(context)!.success,
+          content: 'Login successful!',
+        ).then((_) {
+          Navigator.pushReplacementNamed(context, NavigationService.delivererHome);
+        });
+      }
+    } catch (e) {
+      if (mounted) {
+        CustomDialogs.showErrorDialog(
+          context: context,
+          title: AppLocalizations.of(context)!.error,
+          content: e.toString(),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _isLoading = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final size = MediaQuery.of(context).size;
+    final translations = AppLocalizations.of(context)!;
+
+    return Scaffold(
+      backgroundColor: Colors.white,
+      body: SafeArea(
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            return SingleChildScrollView(
+              padding: const EdgeInsets.symmetric(horizontal: 24.0),
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                child: IntrinsicHeight(
+                  child: Form(
+                    key: _formKey,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        SizedBox(height: size.height * 0.1),
+                        Center(
+                          child: Image.asset(
+                            'assets/images/logo_amenities.png',
+                            width: 150,
+                            height: 150,
+                            fit: BoxFit.contain,
+                          ),
+                        ),
+                        const SizedBox(height: 32.0),
+                        Text(
+                          'Deliverer Login',
+                          style: Theme.of(context).textTheme.displayMedium,
+                        ),
+                        const SizedBox(height: 16.0),
+                        TextFormField(
+                          controller: _emailController,
+                          keyboardType: TextInputType.emailAddress,
+                          decoration: InputDecoration(
+                            labelText: translations.email,
+                            prefixIcon: const Icon(Icons.email),
+                          ),
+                          validator: (value) {
+                            if (value == null || value.isEmpty) {
+                              return translations.emailRequired;
+                            }
+                            if (!RegExp(r'^[^@]+@[^@]+\.[^@]+').hasMatch(value)) {
+                              return translations.invalidEmail;
+                            }
+                            return null;
+                          },
+                        ),
+                        const SizedBox(height: 16.0),
+                        TextFormField(
+                          controller: _passwordController,
+                          obscureText: _obscureText,
+                          decoration: InputDecoration(
+                            labelText: translations.password,
+                            prefixIcon: const Icon(Icons.lock),
+                            suffixIcon: IconButton(
+                              icon: Icon(_obscureText ? Icons.visibility : Icons.visibility_off),
+                              onPressed: () {
+                                setState(() {
+                                  _obscureText = !_obscureText;
+                                });
+                              },
+                            ),
+                          ),
+                          validator: (value) {
+                            if (value == null || value.isEmpty) {
+                              return translations.passwordRequired;
+                            }
+                            return null;
+                          },
+                        ),
+                        const SizedBox(height: 24.0),
+                        ElevatedButton(
+                          onPressed: _isLoading ? null : _handleLogin,
+                          style: ElevatedButton.styleFrom(
+                            minimumSize: const Size(double.infinity, 50),
+                          ),
+                          child: _isLoading
+                              ? const CircularProgressIndicator(color: Colors.white, strokeWidth: 2.0)
+                              : Text(translations.login),
+                        ),
+                        const Spacer(),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+amenities_deliverer_app/lib/screens/deliverer_order_details_screen.dart: (NEW file)
+
+import 'package:amenities_deliverer_app/l10n/app_localizations.dart';
+import 'package:amenities_deliverer_app/models/order.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_orders_provider.dart';
+import 'package:amenities_deliverer_app/utilities/dialogs.dart';
+import 'package:amenities_deliverer_app/widgets/order_item_widget.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:collection/collection.dart'; // For firstWhereOrNull
+import 'package:intl/intl.dart';
+import 'package:url_launcher/url_launcher.dart'; // For opening maps
+
+class DelivererOrderDetailsScreen extends ConsumerStatefulWidget {
+  final String orderId;
+
+  const DelivererOrderDetailsScreen({super.key, required this.orderId});
+
+  @override
+  _DelivererOrderDetailsScreenState createState() => _DelivererOrderDetailsScreenState();
+}
+
+class _DelivererOrderDetailsScreenState extends ConsumerState<DelivererOrderDetailsScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      // Ensure the orders are fetched so we can find the detailed order
+      ref.read(delivererOrdersProvider.notifier).fetchAssignedOrders();
+    });
+  }
+
+  Future<void> _updateOrderStatus(String newStatus) async {
+    final translations = AppLocalizations.of(context)!;
+    try {
+      await ref.read(delivererOrdersProvider.notifier).updateOrderStatus(
+            widget.orderId,
+            newStatus,
+          );
+      if (mounted) {
+        CustomDialogs.showSuccessDialog(
+          context: context,
+          title: translations.success,
+          content: 'Order status updated to $newStatus.',
+        );
+      }
+    } catch (e) {
+      if (mounted) {
+        CustomDialogs.showErrorDialog(
+          context: context,
+          title: translations.error,
+          content: e.toString(),
+        );
+      }
+    }
+  }
+
+  // Function to open maps
+  Future<void> _openMaps(double lat, double lon) async {
+    final String googleMapsUrl = 'https://www.google.com/maps/dir/?api=1&destination=$lat,$lon&travelmode=driving';
+    final String appleMapsUrl = 'https://maps.apple.com/?daddr=$lat,$lon';
+
+    if (await canLaunchUrl(Uri.parse(googleMapsUrl))) {
+      await launchUrl(Uri.parse(googleMapsUrl));
+    } else if (Theme.of(context).platform == TargetPlatform.iOS && await canLaunchUrl(Uri.parse(appleMapsUrl))) {
+      await launchUrl(Uri.parse(appleMapsUrl));
+    } else {
+      CustomDialogs.showErrorDialog(
+        context: context,
+        title: 'Error',
+        content: 'Could not launch maps. Please ensure you have a map app installed.',
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final translations = AppLocalizations.of(context)!;
+    final ordersState = ref.watch(delivererOrdersProvider);
+
+    final order = ordersState.value?.firstWhereOrNull(
+      (o) => o.orderId == widget.orderId,
+    );
+
+    if (order == null) {
+      return Scaffold(
+        appBar: AppBar(title: Text(translations.error)),
+        body: Center(child: Text('Order not found or not assigned to you.')),
+      );
+    }
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Order #${order.orderId.substring(0, 8)}', style: Theme.of(context).textTheme.titleLarge),
+      ),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Card(
+              elevation: 2,
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+              child: Padding(
+                padding: const EdgeInsets.all(16.0),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('Customer Delivery Address:', style: Theme.of(context).textTheme.titleMedium),
+                    Text(order.deliveryAddress.address, style: Theme.of(context).textTheme.bodyLarge),
+                    const SizedBox(height: 16),
+                    Text('Category: ${order.category}', style: Theme.of(context).textTheme.bodyLarge),
+                    Text('Instructions: ${order.instructions}', style: Theme.of(context).textTheme.bodyLarge),
+                    const SizedBox(height: 16),
+                    Text('Order Details:', style: Theme.of(context).textTheme.titleSmall),
+                    OrderItemWidget(details: order.details, category: order.category),
+                    const SizedBox(height: 16),
+                    Text('Current Status: ${order.status}', style: Theme.of(context).textTheme.titleSmall),
+                    if (order.estimatedDeliveryTime != null)
+                      Text(
+                        'Estimated Delivery: ${DateFormat('MMM dd, hh:mm a').format(order.estimatedDeliveryTime!.toLocal())}',
+                        style: Theme.of(context).textTheme.bodyMedium,
+                      ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 24),
+            Text('Actions', style: Theme.of(context).textTheme.titleLarge),
+            const SizedBox(height: 16),
+            // Directions button for deliverer
+            if (order.deliveryAddress.coordinates.lat != null && order.deliveryAddress.coordinates.lon != null)
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton.icon(
+                  icon: const Icon(Icons.directions),
+                  label: Text('Get Directions to Customer'),
+                  onPressed: () => _openMaps(order.deliveryAddress.coordinates.lat, order.deliveryAddress.coordinates.lon),
+                ),
+              ),
+            const SizedBox(height: 16),
+            DropdownButtonFormField<String>(
+              value: order.status,
+              decoration: InputDecoration(
+                labelText: 'Update Order Status',
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+              ),
+              items: ['In Progress', 'Fulfilled', 'Completed', 'Cancelled']
+                  .map((status) => DropdownMenuItem(value: status, child: Text(status)))
+                  .toList(),
+              onChanged: (value) {
+                if (value != null) {
+                  _updateOrderStatus(value);
+                }
+              },
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+amenities_deliverer_app/lib/screens/deliverer_profile_screen.dart: (NEW file)
+
+import 'package:amenities_deliverer_app/l10n/app_localizations.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_profile_provider.dart';
+import 'package:amenities_deliverer_app/utilities/dialogs.dart';
+import 'package:amenities_deliverer_app/utilities/navigation_service.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+class DelivererProfileScreen extends ConsumerStatefulWidget {
+  const DelivererProfileScreen({super.key});
+
+  @override
+  _DelivererProfileScreenState createState() => _DelivererProfileScreenState();
+}
+
+class _DelivererProfileScreenState extends ConsumerState<DelivererProfileScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      ref.read(delivererProfileProvider.notifier).fetchDelivererProfile();
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final translations = AppLocalizations.of(context)!;
+    final delivererProfileState = ref.watch(delivererProfileProvider);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('My Profile', style: Theme.of(context).textTheme.titleLarge),
+      ),
+      body: delivererProfileState.when(
+        data: (profile) => SingleChildScrollView(
+          padding: const EdgeInsets.all(16.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Center(
+                child: CircleAvatar(
+                  radius: 60,
+                  // You might add an image for deliverers later
+                  child: Icon(Icons.person, size: 60),
+                ),
+              ),
+              const SizedBox(height: 24),
+              Text('Deliverer Information', style: Theme.of(context).textTheme.titleLarge),
+              const SizedBox(height: 12),
+              Card(
+                elevation: 2,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                child: Padding(
+                  padding: const EdgeInsets.all(16.0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      _buildProfileRow('Name:', '${profile.deliverer.firstName} ${profile.deliverer.lastName}'),
+                      _buildProfileRow('Email:', profile.deliverer.email),
+                      _buildProfileRow('Phone:', profile.deliverer.phoneNumber),
+                      _buildProfileRow('Status:', profile.deliverer.status.replaceAll('_', ' ').toTitleCase()),
+                      if (profile.deliverer.currentLocation != null)
+                        _buildProfileRow('Current Location:', 'Lat: ${profile.deliverer.currentLocation!.lat.toStringAsFixed(4)}, Lon: ${profile.deliverer.currentLocation!.lon.toStringAsFixed(4)}'),
+                      SizedBox(height: 16),
+                      // Dropdown for status update
+                      DropdownButtonFormField<String>(
+                        value: profile.deliverer.status,
+                        decoration: InputDecoration(
+                          labelText: 'Update Status',
+                          border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+                        ),
+                        items: ['available', 'on_delivery', 'offline']
+                            .map((status) => DropdownMenuItem(value: status, child: Text(status.replaceAll('_', ' ').toTitleCase())))
+                            .toList(),
+                        onChanged: (value) {
+                          if (value != null) {
+                            ref.read(delivererProfileProvider.notifier).updateDelivererStatus(value);
+                          }
+                        },
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 24),
+              Text('My Supplier Information', style: Theme.of(context).textTheme.titleLarge),
+              const SizedBox(height: 12),
+              if (profile.supplier != null)
+                Card(
+                  elevation: 2,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  child: Padding(
+                    padding: const EdgeInsets.all(16.0),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        _buildProfileRow('Supplier Name:', profile.supplier!.name),
+                        _buildProfileRow('Category:', profile.supplier!.category),
+                        _buildProfileRow('Contact Phone:', profile.supplier!.contactPhone),
+                        _buildProfileRow('Supplier Email:', profile.supplier!.email),
+                        // You can add more supplier details here
+                      ],
+                    ),
+                  ),
+                )
+              else
+                Center(child: Text('Supplier information not available.', style: Theme.of(context).textTheme.bodyMedium)),
+              const SizedBox(height: 24),
+              SizedBox(
+                width: double.infinity,
+                child: TextButton.icon(
+                  icon: const Icon(Icons.logout, color: Colors.red),
+                  label: Text(translations.logout, style: TextStyle(color: Colors.red)),
+                  onPressed: () async {
+                    final confirm = await CustomDialogs.showConfirmationDialog(
+                      context: context,
+                      title: translations.logout,
+                      content: translations.confirmLogout,
+                    );
+                    if (confirm) {
+                      await ref.read(delivererAuthProvider.notifier).logout();
+                      Navigator.pushReplacementNamed(context, NavigationService.delivererLogin);
+                    }
+                  },
+                ),
+              ),
+            ],
+          ),
+        ),
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, s) => Center(child: Text('Error loading profile: $e')),
+      ),
+    );
+  }
+
+  Widget _buildProfileRow(String label, String value) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4.0),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            width: 120, // Fixed width for labels
+            child: Text(
+              label,
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
+          ),
+          Expanded(child: Text(value)),
+        ],
+      ),
+    );
+  }
+}
+
+extension StringExtension on String {
+  String toTitleCase() {
+    if (isEmpty) return this;
+    return split(' ').map((word) => word.isNotEmpty ? word[0].toUpperCase() + word.substring(1) : '').join(' ');
+  }
+}
+
+amenities_deliverer_app/lib/screens/splash_screen.dart: (NEW file)
+
+import 'package:amenities_deliverer_app/constants.dart';
+import 'package:amenities_deliverer_app/providers/deliverer_auth_provider.dart';
+import 'package:amenities_deliverer_app/services/preferences_service.dart';
+import 'package:amenities_deliverer_app/utilities/navigation_service.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+class SplashScreen extends ConsumerStatefulWidget {
+  const SplashScreen({super.key});
+
+  @override
+  _SplashScreenState createState() => _SplashScreenState();
+}
+
+class _SplashScreenState extends ConsumerState<SplashScreen> {
+  @override
+  void initState() {
+    super.initState();
+    _navigateAfterDelay();
+  }
+
+  Future<void> _navigateAfterDelay() async {
+    await Future.delayed(const Duration(seconds: 3));
+    final deliverer = ref.read(delivererAuthProvider);
+
+    if (deliverer == null) {
+      Navigator.pushReplacementNamed(context, NavigationService.delivererLogin);
+    } else {
+      Navigator.pushReplacementNamed(context, NavigationService.delivererHome);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.white,
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Image.asset(
+              'assets/images/logo_amenities.png',
+              width: 200,
+              height: 200,
+              fit: BoxFit.contain,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+amenities_deliverer_app/lib/services/mock_deliverer_auth_service.dart: (NEW file)
+
+import 'dart:convert';
+import 'package:flutter/services.dart';
+import 'package:uuid/uuid.dart';
+import 'package:amenities_deliverer_app/models/deliverer.dart';
+
+/// A mock service for deliverer authentication.
+class MockDelivererAuthService {
+  Future<Map<String, dynamic>> _loadDb() async {
+    try {
+      final String jsonString = await rootBundle.loadString('assets/data/db.json');
+      final decoded = json.decode(jsonString);
+      if (decoded is Map) {
+        return decoded.cast<String, dynamic>();
+      } else {
+        throw FormatException('Invalid JSON format: Expected a Map');
+      }
+    } catch (e) {
+      throw Exception('Failed to load database: $e');
+    }
+  }
+
+  Future<void> _saveDb(Map<String, dynamic> db) async {
+    // In a real app, this would save to a backend or persistent storage.
+    // print('Simulating save to db.json: $db');
+  }
+
+  /// Authenticates a deliverer with email and password.
+  /// Returns the Deliverer object if successful, throws an error otherwise.
+  Future<Deliverer> login(String email, String password) async {
+    await Future.delayed(const Duration(milliseconds: 500)); // Simulate network delay
+    final db = await _loadDb();
+    final deliverers = db['deliverers'] as List<dynamic>?;
+
+    if (deliverers == null) {
+      throw Exception('Deliverers list not found in database');
+    }
+
+    final delivererData = deliverers.firstWhere(
+      (d) => d['email'] == email && d['password'] == password,
+      orElse: () => null,
+    );
+
+    if (delivererData == null) {
+      throw 'Invalid email or password';
+    }
+
+    final deliverer = Deliverer.fromJson(delivererData.cast<String, dynamic>());
+
+    // For mock, we don't really generate a complex token, just use the ID.
+    // In a real app, this would involve JWTs etc.
+    final token = deliverer.delivererId; // Using delivererId as a mock token
+    final sessions = db['sessions'] as List<dynamic>? ?? [];
+    sessions.add({
+      'session_id': const Uuid().v4(),
+      'user_id': deliverer.delivererId,
+      'token': token,
+      'created_at': DateTime.now().toIso8601String(),
+      'expires_at': DateTime.now().add(const Duration(days: 7)).toIso8601String(),
+      'is_active': true,
+      'type': 'deliverer', // Distinguish from other sessions
+    });
+    db['sessions'] = sessions;
+    await _saveDb(db);
+
+    return deliverer.copyWith(); // Return a copy, token would be handled by auth state
+  }
+
+  /// Checks if a deliverer is logged in based on a token.
+  Future<Deliverer?> checkLoginStatus(String token) async {
+    await Future.delayed(const Duration(milliseconds: 200)); // Simulate quick check
+    final db = await _loadDb();
+    final sessions = db['sessions'] as List<dynamic>?;
+    final deliverers = db['deliverers'] as List<dynamic>?;
+
+    if (sessions == null || deliverers == null) return null;
+
+    final session = sessions.firstWhere(
+      (s) => s['token'] == token && s['is_active'] && s['type'] == 'deliverer' && DateTime.parse(s['expires_at']).isAfter(DateTime.now()),
+      orElse: () => null,
+    );
+
+    if (session != null) {
+      final delivererData = deliverers.firstWhere(
+        (d) => d['deliverer_id'] == session['user_id'],
+        orElse: () => null,
+      );
+      if (delivererData != null) {
+        return Deliverer.fromJson(delivererData.cast<String, dynamic>());
+      }
+    }
+    return null;
+  }
+}
+
+amenities_deliverer_app/lib/services/mock_deliverer_data_service.dart: (NEW file)
+
+import 'dart:convert';
+import 'package:flutter/services.dart';
+import 'package:amenities_deliverer_app/models/deliverer.dart';
+import 'package:amenities_deliverer_app/models/supplier.dart'; // For Supplier model
+
+/// A mock service for deliverer-specific data, like their own profile and supplier info.
+class MockDelivererDataService {
+  Future<Map<String, dynamic>> _loadDb() async {
+    try {
+      final String jsonString = await rootBundle.loadString('assets/data/db.json');
+      final decoded = json.decode(jsonString);
+      if (decoded is Map) {
+        return decoded.cast<String, dynamic>();
+      } else {
+        throw FormatException('Invalid JSON format: Expected a Map');
+      }
+    } catch (e) {
+      throw Exception('Failed to load database: $e');
+    }
+  }
+
+  Future<void> _saveDb(Map<String, dynamic> db) async {
+    // In a real app, this would save to a backend or persistent storage.
+    // print('Simulating save to db.json: $db');
+  }
+
+  /// Fetches a specific deliverer's profile.
+  Future<Deliverer> getDelivererProfile(String delivererId) async {
+    await Future.delayed(const Duration(milliseconds: 500));
+    final db = await _loadDb();
+    final deliverers = db['deliverers'] as List<dynamic>?;
+
+    if (deliverers == null) {
+      throw Exception('Deliverers list not found in database');
+    }
+
+    final delivererData = deliverers.firstWhere(
+      (d) => d['deliverer_id'] == delivererId,
+      orElse: () => null,
+    );
+
+    if (delivererData == null) {
+      throw 'Deliverer not found.';
+    }
+    return Deliverer.fromJson(delivererData.cast<String, dynamic>());
+  }
+
+  /// Fetches basic supplier information for a given supplier ID.
+  Future<Supplier?> getSupplierInfo(String supplierId) async {
+    await Future.delayed(const Duration(milliseconds: 300));
+    final db = await _loadDb();
+    final suppliers = db['suppliers'] as List<dynamic>?;
+
+    if (suppliers == null) {
+      return null;
+    }
+
+    final supplierData = suppliers.firstWhere(
+      (s) => s['supplier_id'] == supplierId,
+      orElse: () => null,
+    );
+
+    if (supplierData == null) {
+      return null;
+    }
+    // Only return relevant, non-sensitive supplier info to deliverer
+    return Supplier.fromJson(supplierData.cast<String, dynamic>());
+  }
+
+  /// Updates the deliverer's status.
+  Future<void> updateDelivererStatus(String delivererId, String newStatus) async {
+    await Future.delayed(const Duration(milliseconds: 300));
+    final db = await _loadDb();
+    final deliverers = db['deliverers'] as List<dynamic>?;
+
+    if (deliverers == null) {
+      throw Exception('Deliverers list not found in database');
+    }
+
+    final delivererIndex = deliverers.indexWhere((d) => d['deliverer_id'] == delivererId);
+    if (delivererIndex == -1) {
+      throw 'Deliverer not found.';
+    }
+
+    deliverers[delivererIndex]['status'] = newStatus;
+    db['deliverers'] = deliverers;
+    await _saveDb(db);
+  }
+}
+
+amenities_deliverer_app/lib/services/mock_deliverer_order_service.dart: (NEW file)
+
+import 'dart:convert';
+import 'package:flutter/services.dart';
+import 'package:amenities_deliverer_app/models/order.dart'; // For Order model
+import 'package:amenities_deliverer_app/models/deliverer.dart'; // For Deliverer model
+
+/// A mock service for managing orders from the deliverer's perspective.
+class MockDelivererOrderService {
+  Future<Map<String, dynamic>> _loadDb() async {
+    try {
+      final String jsonString = await rootBundle.loadString('assets/data/db.json');
+      final decoded = json.decode(jsonString);
+      if (decoded is Map) {
+        return decoded.cast<String, dynamic>();
+      } else {
+        throw FormatException('Invalid JSON format: Expected a Map');
+      }
+    } catch (e) {
+      throw Exception('Failed to load database: $e');
+    }
+  }
+
+  Future<void> _saveDb(Map<String, dynamic> db) async {
+    // In a real app, this would save to a backend or persistent storage.
+    // print('Simulating save to db.json: $db');
+  }
+
+  /// Fetches all orders assigned to a specific deliverer.
+  Future<List<Order>> getAssignedOrders(String delivererId) async {
+    await Future.delayed(const Duration(milliseconds: 700)); // Simulate network delay
+    final db = await _loadDb();
+    final orders = db['orders'] as List<dynamic>?;
+
+    if (orders == null) {
+      throw Exception('Orders list not found in database');
+    }
+
+    return orders
+        .where((o) => o['assigned_deliverer_id'] == delivererId)
+        .map((orderData) => Order.fromJson(orderData.cast<String, dynamic>()))
+        .toList();
+  }
+
+  /// Updates the status of a specific order by the deliverer.
+  Future<void> updateOrderStatus(String orderId, String newStatus) async {
+    await Future.delayed(const Duration(milliseconds: 500));
+    final db = await _loadDb();
+    final orders = db['orders'] as List<dynamic>?;
+
+    if (orders == null) {
+      throw Exception('Orders list not found in database');
+    }
+
+    final orderIndex = orders.indexWhere((o) => o['order_id'] == orderId);
+    if (orderIndex == -1) {
+      throw 'Order not found.';
+    }
+
+    orders[orderIndex]['status'] = newStatus;
+    // Optionally update deliverer status if order is completed
+    if (newStatus == 'Completed' || newStatus == 'Fulfilled') {
+      final delivererId = orders[orderIndex]['assigned_deliverer_id'] as String?;
+      if (delivererId != null) {
+        final deliverers = db['deliverers'] as List<dynamic>?;
+        final delivererIndex = deliverers?.indexWhere((d) => d['deliverer_id'] == delivererId);
+        if (delivererIndex != -1 && delivererIndex != null) {
+          deliverers![delivererIndex]['status'] = 'available'; // Set deliverer to available
+        }
+      }
+    }
+    db['orders'] = orders;
+    await _saveDb(db);
+  }
+
+  /// Updates a deliverer's current location (mock).
+  Future<void> updateDelivererLocation(String delivererId, double lat, double lon) async {
+    await Future.delayed(const Duration(milliseconds: 200));
+    final db = await _loadDb();
+    final deliverers = db['deliverers'] as List<dynamic>?;
+
+    if (deliverers == null) {
+      throw Exception('Deliverers list not found in database');
+    }
+
+    final delivererIndex = deliverers.indexWhere((d) => d['deliverer_id'] == delivererId);
+    if (delivererIndex == -1) {
+      throw 'Deliverer not found.';
+    }
+
+    deliverers[delivererIndex]['current_location'] = {'lat': lat, 'lon': lon};
+    db['deliverers'] = deliverers;
+    await _saveDb(db);
+  }
+}
+
+amenities_deliverer_app/lib/services/preferences_service.dart: (Same as supplier app)
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+class PreferencesService {
+  static const _hasSeenOnboardingKey = 'has_seen_onboarding';
+  static const _themeKey = 'theme';
+  static const _fontSizeKey = 'font_size';
+
+  Future<void> setHasSeenOnboarding(bool value) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_hasSeenOnboardingKey, value);
+  }
+
+  Future<bool> getHasSeenOnboarding() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getBool(_hasSeenOnboardingKey) ?? false;
+  }
+ 
+
+  Future<String?> getTheme() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getString(_themeKey);
+  }
+
+  Future<void> setTheme(String value) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_themeKey, value);
+  }
+
+  Future<double> getFontSize() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getDouble(_fontSizeKey) ?? 16.0;
+  }
+
+  Future<void> setFontSize(double value) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setDouble(_fontSizeKey, value);
+  }
+
+   Future<String?> getString(String key) async {
+      final prefs = await SharedPreferences.getInstance();
+      return prefs.getString(key);
+    }
+
+    Future<void> setString(String key, String value) async {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(key, value);
+    }
+
+    Future<void> remove(String key) async {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.remove(key);
+    }
+}
+
+final preferencesServiceProvider = Provider<PreferencesService>((ref) {
+  return PreferencesService();
+});
+
+amenities_deliverer_app/lib/utilities/dialogs.dart: (Same as supplier app)
+
+import 'package:flutter/material.dart';
+
+class CustomDialogs {
+  static Future<bool> showConfirmationDialog({
+    required BuildContext context,
+    required String title,
+    required String content,
+    String confirmText = 'Confirm',
+    String cancelText = 'Cancel',
+  }) async {
+    final result = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => AlertDialog(
+        title: Row(
+          children: [
+            const Icon(Icons.warning, color: Colors.orange, size: 28),
+            const SizedBox(width: 12),
+            Text(title, style: const TextStyle(fontSize: 20)),
+          ],
+        ),
+        content: Text(content, style: const TextStyle(fontSize: 16)),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(
+              cancelText,
+              style: const TextStyle(fontSize: 16, color: Colors.grey),
+            ),
+          ),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.orange,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(8),
+              ),
+            ),
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(
+              confirmText,
+              style: const TextStyle(fontSize: 16, color: Colors.white),
+            ),
+          ),
+        ],
+      ),
+    );
+    return result ?? false;
+  }
+
+  static Future<void> showSuccessDialog({
+    required BuildContext context,
+    required String title,
+    required String content,
+    String buttonText = 'OK',
+  }) async {
+    await showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Row(
+          children: [
+            const Icon(Icons.check_circle, color: Colors.green, size: 28),
+            const SizedBox(width: 12),
+            Text(title, style: const TextStyle(fontSize: 20)),
+          ],
+        ),
+        content: Text(content, style: const TextStyle(fontSize: 16)),
+        actions: [
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.green,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(8),
+              ),
+            ),
+            onPressed: () => Navigator.of(context, rootNavigator: true).pop(),
+            child: Text(
+              buttonText,
+              style: const TextStyle(fontSize: 16, color: Colors.white),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  static void showErrorDialog({
+    required BuildContext context,
+    required String title,
+    required String content,
+    String buttonText = 'OK',
+    VoidCallback? onPressed,
+  }) {
+    showDialog(
+      context: context,
+      barrierDismissible: true,
+      builder: (context) => AlertDialog(
+        title: Row(
+          children: [
+            const Icon(Icons.error, color: Colors.red, size: 28),
+            const SizedBox(width: 12),
+            Text(title, style: const TextStyle(fontSize: 20)),
+          ],
+        ),
+        content: Text(content, style: const TextStyle(fontSize: 16)),
+        actions: [
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.red,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(8),
+              ),
+            ),
+            onPressed: () {
+              Navigator.of(context).pop();
+              onPressed?.call();
+            },
+            child: Text(
+              buttonText,
+              style: const TextStyle(fontSize: 16, color: Colors.white),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+amenities_deliverer_app/lib/utilities/navigation_service.dart: (NEW file)
+
+import 'package:flutter/material.dart';
+
+class NavigationService {
+  static final GlobalKey<NavigatorState> navigatorKey =
+      GlobalKey<NavigatorState>();
+
+  // Deliverer App Specific Routes
+  static const String splash = '/';
+  static const String delivererLogin = '/login';
+  static const String delivererHome = '/home';
+  static const String delivererOrderDetails = '/orderDetails';
+  static const String delivererProfile = '/profile';
+
+  static Future<dynamic> pushNamed(String routeName, {Object? arguments}) {
+    return navigatorKey.currentState!
+        .pushNamed(routeName, arguments: arguments);
+  }
+
+  static Future<dynamic> pushReplacementNamed(String routeName,
+      {Object? arguments}) {
+    return navigatorKey.currentState!
+        .pushReplacementNamed(routeName, arguments: arguments);
+  }
+
+  static void pop() {
+    navigatorKey.currentState!.pop();
+  }
+}
+
+amenities_deliverer_app/lib/widgets/order_item_widget.dart: (Copied from supplier app - NEW file)
+
+import 'package:amenities_deliverer_app/l10n/app_localizations.dart';
+import 'package:amenities_deliverer_app/models/order.dart'; // Import the Order model
+import 'package:flutter/material.dart';
+
+class OrderItemWidget extends StatelessWidget {
+  final OrderDetails details;
+  final String category;
+
+  const OrderItemWidget({
+    super.key,
+    required this.details,
+    required this.category,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final translations = AppLocalizations.of(context)!;
+
+    return Card(
+      elevation: 2.0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(8.0),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              category,
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
+            const SizedBox(height: 8.0),
+            if (details.liters != null) ...[
+              Text(
+                '${translations.liters}: ${details.liters} @ \$${details.pricePerLiter?.toStringAsFixed(2)}/L',
+              ),
+            ],
+            if (details.item != null) ...[
+              Text(
+                '${translations.item}: ${details.item!.type}',
+              ),
+              if (details.item!.brand != null)
+                Text('${translations.brand}: ${details.item!.brand}'),
+              if (details.item!.size != null)
+                Text('${translations.size}: ${details.item!.size}'),
+              if (details.item!.name != null)
+                Text('${translations.accessory}: ${details.item!.name}'),
+              Text(
+                '${translations.quantity}: ${details.item!.quantity}',
+              ),
+              Text(
+                '${translations.price}: \$${details.item!.price.toStringAsFixed(2)}',
+              ),
+            ],
+            if (details.type != null) ...[
+              Text('${translations.type}: ${details.type}'),
+              if (details.bags != null)
+                Text('${translations.bags}: ${details.bags}'),
+              if (details.basePrice != null)
+                Text(
+                  '${translations.basePrice}: \$${details.basePrice!.toStringAsFixed(2)}',
+                ),
+              if (details.additionalBags != null)
+                Text(
+                  '${translations.additionalBags}: ${details.additionalBags} @ \$${details.additionalBagPrice?.toStringAsFixed(2)}',
+                ),
+              if (details.pricePerBag != null)
+                Text(
+                  '${translations.pricePerBag}: \$${details.pricePerBag!.toStringAsFixed(2)}',
+                ),
+            ],
+            if (details.trips != null) ...[
+              Text('${translations.trips}: ${details.trips}'),
+              if (details.pricePerTrip != null)
+                Text(
+                  '${translations.pricePerTrip}: \$${details.pricePerTrip!.toStringAsFixed(2)}',
+                ),
+            ],
+            const SizedBox(height: 8.0),
+            Text(
+              '${translations.deliveryFee}: \$${details.deliveryFee.toStringAsFixed(2)}',
+            ),
+            Text(
+              '${translations.totalCost}: \$${details.totalCost.toStringAsFixed(2)}',
+              style: Theme.of(context).textTheme.bodyLarge,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
